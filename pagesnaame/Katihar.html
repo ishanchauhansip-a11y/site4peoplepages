@@ -1,0 +1,2105 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site4People - Jobs & Vacancies in Katihar, Bihar. Your gateway to careers in Katihar with 12K+ applicants and 900+ companies.">
+    <meta name="keywords" content="Jobs Katihar, Careers Bihar, Employment Katihar, Job Portal Bihar, Vacancies Katihar">
+    <meta name="author" content="Site4People">
+    <meta name="canonical" content="https://site4people.com/katihar">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Site4People - Jobs & Vacancies in Katihar, Bihar">
+    <meta property="og:description" content="Explore 3,000+ job opportunities in Katihar. Trusted by 10,000+ job seekers and 900+ companies.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://site4people.com/katihar">
+    <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Katihar_district_map.jpg/1280px-Katihar_district_map.jpg">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Site4People - Jobs & Vacancies in Katihar">
+    <meta name="twitter:description" content="Explore career opportunities in Katihar, Bihar">
+    <meta name="twitter:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Katihar_district_map.jpg/1280px-Katihar_district_map.jpg">
+    
+    <!-- Geo Tags -->
+    <meta name="geo.position" content="25.5410;87.9316">
+    <meta name="ICBM" content="25.5410, 87.9316">
+    <meta name="geo.placename" content="Katihar, Bihar, India">
+    
+    <!-- Google Analytics Placeholder -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    
+    <!-- Google Search Console Placeholder -->
+    <meta name="google-site-verification" content="YOUR_VERIFICATION_CODE">
+    
+    <title>Site4People - Jobs & Vacancies in Katihar, Bihar</title>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --midnight-teal: #640D5F;
+            --deep-pine: #D91656;
+            --amber-gold: #FFB200;
+            --ivory-cream: #fffbf0;
+            --mist-aqua: #EB5B00;
+            --slate-charcoal: #640D5F;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: #ffffff;
+            background: linear-gradient(135deg, #640D5F 0%, #D91656 100%);
+            overflow-x: hidden;
+        }
+
+        /* ============= HEADER & NAVBAR ============= */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+            background: rgba(100, 13, 95, 0.7);
+            border-bottom: 1px solid rgba(235, 91, 0, 0.2);
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            padding: 1rem 2rem;
+        }
+
+        header.scrolled {
+            background: rgba(100, 13, 95, 0.95);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        .navbar {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #FFB200, #EB5B00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: -0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--ivory-cream);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            position: relative;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -6px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #FFB200, #EB5B00);
+            transition: width 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-links a:hover {
+            color: #FFB200;
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: var(--ivory-cream);
+            border-radius: 2px;
+            transition: all 0.3s ease;
+        }
+
+        /* ============= HERO SECTION ============= */
+        .hero {
+            height: 100vh;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            margin-top: 60px;
+            background: linear-gradient(135deg, #640D5F 0%, #D91656 100%);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1400&h=900&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            opacity: 0.5;
+            animation: zoomSlow 20s ease-in-out infinite;
+        }
+
+        @keyframes zoomSlow {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(100, 13, 95, 0.8) 0%, rgba(217, 22, 86, 0.8) 50%, rgba(100, 13, 95, 0.8) 100%);
+            animation: fadeIn 2s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            color: var(--ivory-cream);
+            animation: slideUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.2s both;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+            color: rgba(247, 243, 237, 0.9);
+            font-weight: 300;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.6rem 1.5rem;
+            background: rgba(235, 91, 0, 0.15);
+            border: 1px solid #EB5B00;
+            border-radius: 50px;
+            color: #EB5B00;
+            font-size: 0.9rem;
+            margin-bottom: 2rem;
+            font-weight: 600;
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: slideUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.4s both;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.6s ease;
+            z-index: 1;
+        }
+
+        .btn:hover::before {
+            left: 100%;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #FFB200, #EB5B00);
+            color: white;
+            box-shadow: 0 8px 20px rgba(255, 178, 0, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(235, 91, 0, 0.6);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--ivory-cream);
+            border: 2px solid #EB5B00;
+            box-shadow: 0 8px 20px rgba(235, 91, 0, 0.2);
+        }
+
+        .btn-secondary:hover {
+            transform: translateY(-3px);
+            background: rgba(235, 91, 0, 0.15);
+            box-shadow: 0 12px 30px rgba(235, 91, 0, 0.4);
+        }
+
+        /* ============= FLOATING PARTICLES ============= */
+        .particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: 5;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .particle1 {
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(235, 91, 0, 0.3) 0%, transparent 70%);
+            top: 10%;
+            left: 10%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        .particle2 {
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(255, 178, 0, 0.2) 0%, transparent 70%);
+            bottom: 20%;
+            right: 15%;
+            animation: float 10s ease-in-out infinite reverse;
+        }
+
+        .particle3 {
+            width: 250px;
+            height: 250px;
+            background: radial-gradient(circle, rgba(235, 91, 0, 0.15) 0%, transparent 70%);
+            top: 50%;
+            right: 5%;
+            animation: float 12s ease-in-out infinite;
+        }
+
+        /* ============= STATS CARDS ============= */
+        .stats-container {
+            position: relative;
+            z-index: 20;
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 3rem;
+            animation: slideUp 1s cubic-bezier(0.25, 0.46, 0.45, 0.94) 0.6s both;
+        }
+
+        .stat-card {
+            backdrop-filter: blur(20px);
+            background: rgba(247, 243, 237, 0.05);
+            border: 1px solid rgba(235, 91, 0, 0.2);
+            padding: 2rem 2.5rem;
+            border-radius: 12px;
+            text-align: center;
+            min-width: 200px;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        }
+
+        .stat-card:hover {
+            transform: translateY(-8px);
+            background: rgba(235, 91, 0, 0.1);
+            border-color: #EB5B00;
+            box-shadow: 0 12px 40px rgba(235, 91, 0, 0.3);
+        }
+
+        .stat-number {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #FFB200;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: rgba(247, 243, 237, 0.8);
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        /* ============= GENERAL SECTION STYLES ============= */
+        section {
+            padding: 6rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            animation: fadeInUp 1s ease-out both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        section:nth-child(2) { animation-delay: 0.1s; }
+        section:nth-child(3) { animation-delay: 0.2s; }
+        section:nth-child(4) { animation-delay: 0.3s; }
+
+        section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.5px;
+        }
+
+        section h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin-bottom: 2rem;
+        }
+
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: #ffffff;
+            margin-bottom: 3rem;
+            opacity: 0.8;
+        }
+
+        /* ============= WORK HISTORY SECTION ============= */
+        .work-history {
+            background: linear-gradient(135deg, rgba(255, 178, 0, 0.95) 0%, rgba(235, 91, 0, 0.9) 100%);
+            border-radius: 20px;
+            padding: 4rem;
+            margin: 4rem 0;
+        }
+
+        .timeline-card {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+            align-items: center;
+            opacity: 0;
+        }
+
+        .timeline-card:nth-child(odd) {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .timeline-card:nth-child(even) {
+            grid-template-columns: 1fr 1fr;
+            direction: rtl;
+        }
+
+        .timeline-card:nth-child(even) > * {
+            direction: ltr;
+        }
+
+        .timeline-content {
+            padding: 1.5rem;
+        }
+
+        .timeline-content h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.6rem;
+            color: #ffffff;
+            margin-bottom: 1rem;
+        }
+
+        .timeline-content p {
+            color: #ffffff;
+            line-height: 1.7;
+            opacity: 0.85;
+        }
+
+        .timeline-image {
+            height: 300px;
+            border-radius: 12px;
+            overflow: hidden;
+            background-size: cover;
+            background-position: center;
+            box-shadow: 0 12px 40px rgba(8, 28, 31, 0.2);
+            transition: transform 0.5s ease;
+        }
+
+        .timeline-image:hover {
+            transform: scale(1.05);
+        }
+
+        /* ============= JOB HISTORY SECTION ============= */
+        .job-history {
+            background: linear-gradient(135deg, #640D5F 0%, #D91656 100%);
+            color: white;
+        }
+
+        .history-timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .history-timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(180deg, #FFB200, #EB5B00);
+            transform: translateX(-1px);
+        }
+
+        .history-item {
+            margin-bottom: 3rem;
+            opacity: 0;
+        }
+
+        .history-item:nth-child(odd) {
+            text-align: right;
+            padding-right: 55%;
+        }
+
+        .history-item:nth-child(even) {
+            text-align: left;
+            padding-left: 55%;
+        }
+
+        .history-dot {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            width: 16px;
+            height: 16px;
+            background: #FFB200;
+            border: 4px solid white;
+            border-radius: 50%;
+            transform: translateX(-50%);
+            box-shadow: 0 0 20px rgba(255, 178, 0, 0.5);
+        }
+
+        .history-box {
+            background: linear-gradient(135deg, rgba(235, 91, 0, 0.1) 0%, rgba(255, 178, 0, 0.05) 100%);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 3px solid #EB5B00;
+            transition: all 0.4s ease;
+        }
+
+        .history-box:hover {
+            transform: translateY(-5px);
+            border-left-color: #FFB200;
+            background: linear-gradient(135deg, rgba(235, 91, 0, 0.15) 0%, rgba(255, 178, 0, 0.1) 100%);
+        }
+
+        .history-year {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: #FFB200;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+
+        .history-title {
+            font-weight: 600;
+            color: white;
+            margin-bottom: 0.5rem;
+        }
+
+        .history-desc {
+            color: white;
+            opacity: 0.7;
+            font-size: 0.95rem;
+        }
+
+        /* ============= JOB MARKET SECTION ============= */
+        .job-market {
+            background: linear-gradient(135deg, #640D5F 0%, #D91656 100%);
+            color: var(--ivory-cream);
+        }
+
+        .market-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .market-card {
+            background: rgba(247, 243, 237, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(235, 91, 0, 0.3);
+            padding: 2rem;
+            border-radius: 12px;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            cursor: pointer;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .market-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(235, 91, 0, 0.2), transparent);
+            transition: left 0.6s ease;
+            z-index: 1;
+        }
+
+        .market-card:hover::before {
+            left: 100%;
+        }
+
+        .market-card:hover {
+            transform: translateY(-8px);
+            border-color: #EB5B00;
+            background: rgba(235, 91, 0, 0.15);
+            box-shadow: 0 12px 40px rgba(235, 91, 0, 0.3);
+        }
+
+        .market-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .market-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: #ffffff;
+        }
+
+        .market-growth {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #FFB200;
+            margin-bottom: 1rem;
+        }
+
+        .progress-bar {
+            height: 6px;
+            background: rgba(235, 91, 0, 0.2);
+            border-radius: 3px;
+            overflow: hidden;
+            margin-bottom: 1rem;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #EB5B00, #FFB200);
+            border-radius: 3px;
+            width: 0;
+            animation: growProgress 1.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+        }
+
+        @keyframes growProgress {
+            to { width: 100%; }
+        }
+
+        .market-desc {
+            font-size: 0.9rem;
+            color: rgba(247, 243, 237, 0.8);
+            line-height: 1.6;
+        }
+
+        /* ============= COMPANIES SECTION ============= */
+        .companies {
+            background: linear-gradient(135deg, #640D5F 0%, #D91656 100%);
+            color: #ffffff;
+        }
+
+        .companies-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .company-card {
+            background: rgba(100, 13, 95, 0.3);
+            border: 2px solid rgba(235, 91, 0, 0.3);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+
+        .company-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200px;
+            height: 200px;
+            background: radial-gradient(circle, rgba(235, 91, 0, 0.1) 0%, transparent 70%);
+            transition: all 0.5s ease;
+        }
+
+        .company-card:hover::before {
+            right: -10%;
+            top: -10%;
+        }
+
+        .company-card:hover {
+            transform: translateY(-12px);
+            border-color: #EB5B00;
+            box-shadow: 0 20px 50px rgba(235, 91, 0, 0.2);
+            background: linear-gradient(135deg, rgba(235, 91, 0, 0.1) 0%, rgba(255, 178, 0, 0.05) 100%);
+        }
+
+        .company-logo {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 1.5rem;
+            background: linear-gradient(135deg, #FFB200, #EB5B00);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: white;
+        }
+
+        .company-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            color: #FFB200;
+            margin-bottom: 0.5rem;
+        }
+
+        .company-industry {
+            display: inline-block;
+            padding: 0.4rem 1rem;
+            background: linear-gradient(135deg, rgba(235, 91, 0, 0.15), rgba(255, 178, 0, 0.1));
+            color: #FFB200;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-bottom: 1rem;
+        }
+
+        .hiring-badge {
+            display: inline-block;
+            padding: 0.4rem 1rem;
+            background: linear-gradient(135deg, #FFB200, #EB5B00);
+            color: white;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+        }
+
+        .company-desc {
+            color: white;
+            font-size: 0.95rem;
+            line-height: 1.6;
+            opacity: 0.8;
+        }
+
+        /* ============= FORM SECTION ============= */
+        .form-section {
+            background: linear-gradient(135deg, #640D5F 0%, #D91656 100%);
+            color: var(--ivory-cream);
+        }
+
+        .form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(247, 243, 237, 0.05);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(235, 91, 0, 0.3);
+            padding: 3rem;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            position: relative;
+        }
+
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            background: rgba(247, 243, 237, 0.1);
+            border: 1px solid rgba(235, 91, 0, 0.3);
+            border-radius: 8px;
+            color: var(--ivory-cream);
+            font-family: 'DM Sans', sans-serif;
+            font-size: 0.95rem;
+            transition: all 0.4s ease;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: rgba(247, 243, 237, 0.5);
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            background: rgba(235, 91, 0, 0.15);
+            border-color: #EB5B00;
+            box-shadow: 0 0 20px rgba(235, 91, 0, 0.4);
+        }
+
+        .form-group select option {
+            background: #640D5F;
+            color: var(--ivory-cream);
+        }
+
+        .form-label {
+            position: absolute;
+            top: -25px;
+            left: 0;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: #FFB200;
+            opacity: 0;
+            transition: all 0.3s ease;
+            pointer-events: none;
+        }
+
+        .form-group input:focus ~ .form-label,
+        .form-group textarea:focus ~ .form-label,
+        .form-group select:focus ~ .form-label {
+            opacity: 1;
+            top: -30px;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-group input:valid,
+        .form-group textarea:valid,
+        .form-group select:valid {
+            border-color: #EB5B00;
+        }
+
+        .form-submit {
+            width: 100%;
+            padding: 1rem;
+            background: linear-gradient(135deg, #FFB200, #EB5B00);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            position: relative;
+            overflow: hidden;
+            margin-top: 1rem;
+        }
+
+        .form-submit::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.6s ease;
+        }
+
+        .form-submit:hover::before {
+            left: 100%;
+        }
+
+        .form-submit:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(235, 91, 0, 0.6);
+        }
+
+        .form-submit:active {
+            transform: translateY(-1px);
+        }
+
+        .success-popup {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            background: linear-gradient(135deg, #EB5B00, #FFB200);
+            color: white;
+            padding: 1.5rem 2rem;
+            border-radius: 10px;
+            font-weight: 600;
+            box-shadow: 0 12px 30px rgba(235, 91, 0, 0.4);
+            animation: slideInUp 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            z-index: 2000;
+        }
+
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* ============= TESTIMONIALS SECTION ============= */
+        .testimonials {
+            background: linear-gradient(135deg, #FFB200 0%, #EB5B00 100%);
+            color: white;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .testimonial-card {
+            background: rgba(100, 13, 95, 0.3);
+            border: 1px solid rgba(235, 91, 0, 0.3);
+            padding: 2rem;
+            border-radius: 12px;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: -30px;
+            left: -10px;
+            font-size: 6rem;
+            color: #FFB200;
+            opacity: 0.1;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .testimonial-card:hover {
+            transform: translateY(-8px);
+            border-color: #EB5B00;
+            box-shadow: 0 12px 40px rgba(235, 91, 0, 0.2);
+            background: linear-gradient(135deg, rgba(235, 91, 0, 0.1) 0%, rgba(255, 178, 0, 0.05) 100%);
+        }
+
+        .testimonial-text {
+            color: white;
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            position: relative;
+            z-index: 2;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: #FFB200;
+            margin-bottom: 0.3rem;
+        }
+
+        .testimonial-role {
+            font-size: 0.9rem;
+            color: white;
+            opacity: 0.7;
+        }
+
+        .star-rating {
+            color: #FFB200;
+            font-size: 1rem;
+            margin-top: 1rem;
+        }
+
+        /* ============= FOOTER ============= */
+        footer {
+            background: linear-gradient(135deg, #640D5F 0%, #D91656 100%);
+            color: var(--ivory-cream);
+            padding: 4rem 2rem 2rem;
+            border-top: 2px solid rgba(235, 91, 0, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        footer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #FFB200, #EB5B00, #FFB200);
+            animation: shimmer 3s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            margin-bottom: 1.5rem;
+            color: #FFB200;
+        }
+
+        .footer-section ul {
+            list-style: none;
+        }
+
+        .footer-section ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-section a {
+            color: var(--ivory-cream);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: #EB5B00;
+        }
+
+        .newsletter-form {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .newsletter-input {
+            flex: 1;
+            padding: 0.8rem 1rem;
+            background: rgba(247, 243, 237, 0.1);
+            border: 1px solid rgba(235, 91, 0, 0.3);
+            border-radius: 6px;
+            color: var(--ivory-cream);
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .newsletter-input::placeholder {
+            color: rgba(247, 243, 237, 0.5);
+        }
+
+        .newsletter-input:focus {
+            outline: none;
+            border-color: #EB5B00;
+            background: rgba(235, 91, 0, 0.1);
+        }
+
+        .newsletter-btn {
+            padding: 0.8rem 1.5rem;
+            background: linear-gradient(135deg, #FFB200, #EB5B00);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.4s ease;
+        }
+
+        .newsletter-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(235, 91, 0, 0.4);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(247, 243, 237, 0.1);
+            border: 1px solid rgba(87, 197, 182, 0.3);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--ivory-cream);
+            text-decoration: none;
+            transition: all 0.4s ease;
+        }
+
+        .social-icon:hover {
+            background: var(--mist-aqua);
+            color: var(--midnight-teal);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(87, 197, 182, 0.2);
+            padding-top: 2rem;
+            text-align: center;
+            color: rgba(247, 243, 237, 0.7);
+        }
+
+        /* ============= RESPONSIVE DESIGN ============= */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hamburger {
+                display: flex;
+            }
+
+            .nav-links.active {
+                display: flex;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                right: 0;
+                flex-direction: column;
+                gap: 0;
+                background: rgba(8, 28, 31, 0.95);
+                padding: 1rem;
+            }
+
+            .timeline-card {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-card:nth-child(even) {
+                direction: ltr;
+            }
+
+            .timeline-card:nth-child(odd),
+            .timeline-card:nth-child(even) {
+                grid-template-columns: 1fr;
+            }
+
+            .history-timeline::before {
+                left: 0;
+            }
+
+            .history-item:nth-child(odd),
+            .history-item:nth-child(even) {
+                text-align: left;
+                padding-left: 60px;
+            }
+
+            .history-dot {
+                left: 0;
+                transform: translateX(-50%);
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .work-history {
+                padding: 2rem;
+            }
+
+            .form-container {
+                padding: 1.5rem;
+            }
+
+            section {
+                padding: 4rem 1rem;
+            }
+
+            .success-popup {
+                left: 1rem;
+                right: 1rem;
+                bottom: 1rem;
+            }
+        }
+
+        /* ============= SCROLL ANIMATIONS ============= */
+        .scroll-fade {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .scroll-fade.visible {
+            animation: fadeInUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+        }
+
+        .scroll-fade:nth-child(2).visible {
+            animation-delay: 0.1s;
+        }
+
+        .scroll-fade:nth-child(3).visible {
+            animation-delay: 0.2s;
+        }
+
+        .scroll-fade:nth-child(4).visible {
+            animation-delay: 0.3s;
+        }
+
+        .scroll-fade:nth-child(5).visible {
+            animation-delay: 0.4s;
+        }
+    
+        /* --- Global Mobile-First Responsive Overrides --- */
+        
+        /* 1. Global Box Sizing & Viewport Overflow Safety */
+        *, *::before, *::after {
+            box-sizing: border-box !important;
+        }
+        
+        html, body {
+            max-width: 100vw !important;
+            overflow-x: hidden !important;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* 2. Media & Images */
+        img, video, iframe, embed, object {
+            max-width: 100% !important;
+            height: auto !important;
+            display: block;
+        }
+
+        /* 3. Typography & Headings */
+        h1, .hero-sec h1, .hero-section h1, #hero h1, .hero h1 {
+            font-size: clamp(2rem, 6vw, 4rem) !important;
+            line-height: 1.15 !important;
+        }
+        
+        h2, .section-title {
+            font-size: clamp(1.75rem, 5vw, 2.8rem) !important;
+            line-height: 1.25 !important;
+        }
+        
+        h3 {
+            font-size: clamp(1.25rem, 4vw, 1.75rem) !important;
+        }
+
+        p, .section-desc, .editorial-content p {
+            font-size: clamp(1rem, 2vw, 1.15rem) !important;
+        }
+
+        .site-logo, .brand, .logo {
+            font-size: clamp(1.5rem, 4vw, 2.2rem) !important;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 768px) {
+            /* 4. Layout Fixes: Convert Fixed-width & Grids */
+            .history-grid, 
+            .market-grid, 
+            .grid-matrix, 
+            .companies-grid, 
+            .companies-cards-grid, 
+            .card-grid,
+            .history-cards-grid,
+            .evolution-row,
+            .features-grid {
+                display: grid !important;
+                grid-template-columns: 1fr !important;
+                gap: 1.5rem !important;
+            }
+            
+            /* Section and Container Spacing */
+            section {
+                padding: 3rem 1.5rem !important;
+            }
+            
+            .container, .section-container, .wrapper {
+                padding-left: 15px !important;
+                padding-right: 15px !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            
+            /* Form Wrappers */
+            .form-wrapper, 
+            .form-container-inner, 
+            .form-card-wrapper,
+            .form-container {
+                padding: 2rem 1.2rem !important;
+                margin: 0 10px !important;
+            }
+
+            /* Timeline specific overrides */
+            .timeline::after {
+                left: 20px !important;
+            }
+            .timeline-container {
+                width: 100% !important;
+                padding-left: 3rem !important;
+                padding-right: 0 !important;
+            }
+            .timeline-container.right {
+                left: 0 !important;
+            }
+            .timeline-container::after {
+                left: 12px !important;
+            }
+            
+            /* Image banners */
+            .section-banner-img {
+                height: 250px !important;
+                margin-bottom: 2rem !important;
+            }
+
+            /* 5. Forms full width */
+            form, .field-row {
+                width: 100% !important;
+            }
+            
+            input, select, textarea, .form-control, .input-element {
+                width: 100% !important;
+                max-width: 100% !important;
+                font-size: 16px !important; /* Prevents iOS zoom */
+                padding: 14px !important;
+            }
+            
+            .tel-wrapper, .input-box-wrapper {
+                width: 100% !important;
+                display: flex !important;
+                flex-direction: row !important;
+            }
+
+            /* 6. Buttons & CTAs Touch-Friendly */
+            .cta-btn, .hero-cta, .submit-btn, .action-submit-btn, button:not(#btt):not(.hamburger):not(.burger-btn):not(#searchBtn) {
+                min-height: 48px !important; /* Minimum touch target size */
+                padding: 14px 24px !important;
+                font-size: 1.05rem !important;
+                width: 100% !important;
+                display: block !important;
+                text-align: center !important;
+                margin-top: 10px !important;
+            }
+            
+            .cta-btn {
+                width: auto !important;
+                display: inline-block !important;
+            }
+            
+            /* 7. Navigation Fixes if existing CSS missing */
+            .hamburger, .burger-btn {
+                display: flex !important;
+                z-index: 1001 !important;
+            }
+            
+            .nav-links, .nav-menu, #navWindowMenu, #navLinks {
+                display: none;
+                flex-direction: column !important;
+                position: absolute !important;
+                top: 100% !important;
+                left: 0 !important;
+                width: 100% !important;
+                background-color: var(--primary-color, #1e3a8a) !important;
+                padding: 1.5rem !important;
+                z-index: 1000 !important;
+            }
+            
+            .nav-links.active, .nav-links.show, #navWindowMenu.show, #navLinks.active {
+                display: flex !important;
+            }
+        }
+        
+        /* Extra small devices */
+        @media (max-width: 480px) {
+            section {
+                padding: 2.5rem 1rem !important;
+            }
+            .form-wrapper, .form-container-inner {
+                padding: 1.5rem 1rem !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="navbar">
+            <div class="logo">Site4People</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#work">Work History</a></li>
+                <li><a href="#market">Job Market</a></li>
+                <li><a href="#companies">Companies</a></li>
+                <li><a href="#contact-section">Apply</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="particles">
+            <div class="particle particle1"></div>
+            <div class="particle particle2"></div>
+            <div class="particle particle3"></div>
+        </div>
+
+        <div class="hero-content">
+            <span class="badge">Trusted by 10,000+ Job Seekers</span>
+            <h1>Jobs & Vacancies in Katihar</h1>
+            <p>Your Gateway to Careers in Katihar, Bihar</p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary">Explore Careers</button>
+                <button class="btn btn-secondary">Apply Now</button>
+            </div>
+        </div>
+
+        <div class="stats-container">
+            <div class="stat-card">
+                <div class="stat-number">12K+</div>
+                <div class="stat-label">Applicants</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">900+</div>
+                <div class="stat-label">Companies</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">3000+</div>
+                <div class="stat-label">Opportunities</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORK HISTORY SECTION -->
+    <section class="work-history" id="work">
+        <h2>Work & Heritage of Katihar</h2>
+        <p class="section-subtitle">Discover the rich employment legacy and traditions of Katihar, Bihar</p>
+
+        <div class="timeline-card scroll-fade">
+            <div class="timeline-content">
+                <h4>Agricultural Heritage</h4>
+                <p>Katihar has a strong agricultural foundation with farmers cultivating rice, wheat, and various seasonal crops. The district is known for its fertile lands along the Ganges plain, supporting traditional and modern farming practices that continue to provide livelihoods to thousands of families.</p>
+            </div>
+            <div class="timeline-image" style="background-image: url('https://images.unsplash.com/photo-1574943320219-553eb2dc72ee?w=600&h=400&fit=crop');"></div>
+        </div>
+
+        <div class="timeline-card scroll-fade">
+            <div class="timeline-image" style="background-image: url('https://images.unsplash.com/photo-1487730116645-74489c95b41b?w=600&h=400&fit=crop');"></div>
+            <div class="timeline-content">
+                <h4>Artisan Crafts</h4>
+                <p>Traditional craftspeople in Katihar continue the legacy of handloom weaving, pottery, and bamboo crafts. These skilled artisans preserve cultural heritage while creating employment opportunities in the informal economy and tourist markets.</p>
+            </div>
+        </div>
+
+        <div class="timeline-card scroll-fade">
+            <div class="timeline-content">
+                <h4>Trade & Commerce</h4>
+                <p>Katihar's strategic location has made it a trade hub for centuries. Local merchants and traders connect the district with major markets, facilitating commerce in agricultural products, textiles, and goods. Modern retail and e-commerce are expanding these opportunities.</p>
+            </div>
+            <div class="timeline-image" style="background-image: url('https://images.unsplash.com/photo-1556740738-b6a63e27c4df?w=600&h=400&fit=crop');"></div>
+        </div>
+
+        <div class="timeline-card scroll-fade">
+            <div class="timeline-image" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=600&h=400&fit=crop');"></div>
+            <div class="timeline-content">
+                <h4>Education Sector Growth</h4>
+                <p>The education sector in Katihar is rapidly expanding with schools, colleges, and skill training centers. Teachers, administrators, and support staff are in high demand as the district invests in human capital development and literacy initiatives.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOB HISTORY SECTION -->
+    <section class="job-history">
+        <h2>Employment Evolution in Katihar</h2>
+        <p class="section-subtitle">Understanding how job opportunities have transformed over decades</p>
+
+        <div class="history-timeline">
+            <div class="history-item scroll-fade">
+                <div class="history-dot"></div>
+                <div class="history-box">
+                    <div class="history-year">1980-1995</div>
+                    <div class="history-title">Agricultural Era</div>
+                    <div class="history-desc">Primary employment in farming, animal husbandry, and basic trade. Government jobs were rare and highly competitive.</div>
+                </div>
+            </div>
+
+            <div class="history-item scroll-fade">
+                <div class="history-dot"></div>
+                <div class="history-box">
+                    <div class="history-year">1996-2005</div>
+                    <div class="history-title">Government Employment Boom</div>
+                    <div class="history-desc">Expansion of public sector jobs in education, healthcare, and administration following liberalization policies.</div>
+                </div>
+            </div>
+
+            <div class="history-item scroll-fade">
+                <div class="history-dot"></div>
+                <div class="history-box">
+                    <div class="history-year">2006-2015</div>
+                    <div class="history-title">Private Sector Growth</div>
+                    <div class="history-desc">Emergence of private companies, retail chains, and service sector jobs. First wave of outsourcing and BPO operations.</div>
+                </div>
+            </div>
+
+            <div class="history-item scroll-fade">
+                <div class="history-dot"></div>
+                <div class="history-box">
+                    <div class="history-year">2016-2024</div>
+                    <div class="history-title">Digital Transformation</div>
+                    <div class="history-desc">IT services, e-commerce, digital marketing, and skill-based jobs surge. Startups and freelancing become viable career options.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- JOB MARKET SECTION -->
+    <section class="job-market" id="market">
+        <h2>Current Job Market in Katihar</h2>
+        <p class="section-subtitle">Hot sectors with highest demand and growth potential</p>
+
+        <div class="market-grid">
+            <div class="market-card scroll-fade">
+                <div class="market-icon">💻</div>
+                <div class="market-title">IT & Technology</div>
+                <div class="market-growth">+45%</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 45%; animation-delay: 0s;"></div>
+                </div>
+                <div class="market-desc">Software development, web design, and IT support services are rapidly growing with remote work opportunities.</div>
+            </div>
+
+            <div class="market-card scroll-fade">
+                <div class="market-icon">🏥</div>
+                <div class="market-title">Healthcare</div>
+                <div class="market-growth">+38%</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 38%; animation-delay: 0.1s;"></div>
+                </div>
+                <div class="market-desc">Doctors, nurses, technicians, and healthcare administrators are in high demand at expanding medical facilities.</div>
+            </div>
+
+            <div class="market-card scroll-fade">
+                <div class="market-icon">📚</div>
+                <div class="market-title">Education</div>
+                <div class="market-growth">+32%</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 32%; animation-delay: 0.2s;"></div>
+                </div>
+                <div class="market-desc">Teachers, online tutors, and educational consultants are needed for schools and e-learning platforms.</div>
+            </div>
+
+            <div class="market-card scroll-fade">
+                <div class="market-icon">🛍️</div>
+                <div class="market-title">Retail & E-commerce</div>
+                <div class="market-growth">+52%</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 52%; animation-delay: 0.3s;"></div>
+                </div>
+                <div class="market-desc">Store managers, customer service, logistics coordinators, and delivery personnel for growing retail chains.</div>
+            </div>
+
+            <div class="market-card scroll-fade">
+                <div class="market-icon">🚚</div>
+                <div class="market-title">Logistics & Supply Chain</div>
+                <div class="market-growth">+48%</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 48%; animation-delay: 0.4s;"></div>
+                </div>
+                <div class="market-desc">Drivers, warehouse workers, and logistics coordinators needed for booming delivery and distribution networks.</div>
+            </div>
+
+            <div class="market-card scroll-fade">
+                <div class="market-icon">🏭</div>
+                <div class="market-title">Manufacturing</div>
+                <div class="market-growth">+35%</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 35%; animation-delay: 0.5s;"></div>
+                </div>
+                <div class="market-desc">Factory workers, supervisors, and quality control experts for expanding manufacturing units in the region.</div>
+            </div>
+
+            <div class="market-card scroll-fade">
+                <div class="market-icon">🌾</div>
+                <div class="market-title">Agriculture Tech</div>
+                <div class="market-growth">+28%</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 28%; animation-delay: 0.6s;"></div>
+                </div>
+                <div class="market-desc">Agricultural consultants, drone pilots, and agritech specialists helping farmers adopt modern practices.</div>
+            </div>
+
+            <div class="market-card scroll-fade">
+                <div class="market-icon">🏨</div>
+                <div class="market-title">Tourism & Hospitality</div>
+                <div class="market-growth">+25%</div>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: 25%; animation-delay: 0.7s;"></div>
+                </div>
+                <div class="market-desc">Hotel staff, tour guides, and hospitality managers for growing tourism infrastructure and guest houses.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPANIES SECTION -->
+    <section class="companies" id="companies">
+        <h2>Top Employers in Katihar</h2>
+        <p class="section-subtitle">Leading companies actively hiring talented professionals</p>
+
+        <div class="companies-grid">
+            <div class="company-card scroll-fade">
+                <div class="company-logo">KTP</div>
+                <div class="company-name">Katihar Tech Park</div>
+                <div class="company-industry">Technology</div>
+                <div class="hiring-badge">Actively Hiring</div>
+                <p class="company-desc">Leading software development and IT solutions provider serving clients across India and Southeast Asia.</p>
+            </div>
+
+            <div class="company-card scroll-fade">
+                <div class="company-logo">KAG</div>
+                <div class="company-name">Katihar Agro Group</div>
+                <div class="company-industry">Agriculture</div>
+                <div class="hiring-badge">Actively Hiring</div>
+                <p class="company-desc">Innovative agricultural company promoting sustainable farming and organic produce across Bihar region.</p>
+            </div>
+
+            <div class="company-card scroll-fade">
+                <div class="company-logo">KHM</div>
+                <div class="company-name">Katihar Healthcare</div>
+                <div class="company-industry">Healthcare</div>
+                <div class="hiring-badge">Actively Hiring</div>
+                <p class="company-desc">Multi-specialty hospital chain providing quality medical services and employment to healthcare professionals.</p>
+            </div>
+
+            <div class="company-card scroll-fade">
+                <div class="company-logo">KEC</div>
+                <div class="company-name">Katihar Education Corp</div>
+                <div class="company-industry">Education</div>
+                <div class="hiring-badge">Actively Hiring</div>
+                <p class="company-desc">Progressive education institution running schools and colleges with focus on skill development and innovation.</p>
+            </div>
+
+            <div class="company-card scroll-fade">
+                <div class="company-logo">KRS</div>
+                <div class="company-name">Katihar Retail Solutions</div>
+                <div class="company-industry">Retail</div>
+                <div class="hiring-badge">Actively Hiring</div>
+                <p class="company-desc">Fast-growing retail chain operating modern stores and warehouses across North Bihar region.</p>
+            </div>
+
+            <div class="company-card scroll-fade">
+                <div class="company-logo">KLG</div>
+                <div class="company-name">Katihar Logistics</div>
+                <div class="company-industry">Logistics</div>
+                <div class="hiring-badge">Actively Hiring</div>
+                <p class="company-desc">Reliable logistics and courier services connecting Katihar to major markets across the country.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- APPLICATION FORM SECTION -->
+    
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+        <h2>Success Stories from Our Community</h2>
+        <p class="section-subtitle">Real experiences from job seekers and employers in Katihar</p>
+
+        <div class="testimonials-grid">
+            <div class="testimonial-card scroll-fade">
+                <div class="testimonial-text">
+                    "Site4People helped me find my dream job in just 3 weeks. The application process was smooth and I received callbacks from multiple companies. Highly recommended!"
+                </div>
+                <div class="testimonial-author">Rajesh Kumar</div>
+                <div class="testimonial-role">Software Developer, Katihar Tech Park</div>
+                <div class="star-rating">★★★★★</div>
+            </div>
+
+            <div class="testimonial-card scroll-fade">
+                <div class="testimonial-text">
+                    "As an employer, we found Site4People to be the best platform for reaching quality candidates in Katihar. The talent pool is impressive and responsive."
+                </div>
+                <div class="testimonial-author">Priya Singh</div>
+                <div class="testimonial-role">HR Manager, Katihar Healthcare</div>
+                <div class="star-rating">★★★★★</div>
+            </div>
+
+            <div class="testimonial-card scroll-fade">
+                <div class="testimonial-text">
+                    "I switched careers with confidence thanks to the detailed job market insights provided. The guidance helped me choose the right sector for my skills."
+                </div>
+                <div class="testimonial-author">Anjali Sharma</div>
+                <div class="testimonial-role">Healthcare Administrator</div>
+                <div class="star-rating">★★★★★</div>
+            </div>
+
+            <div class="testimonial-card scroll-fade">
+                <div class="testimonial-text">
+                    "Finding local talent was a challenge until we partnered with Site4People. Now we have a steady stream of qualified candidates for our retail locations."
+                </div>
+                <div class="testimonial-author">Vikram Patel</div>
+                <div class="testimonial-role">Operations Head, Katihar Retail Solutions</div>
+                <div class="star-rating">★★★★★</div>
+            </div>
+
+            <div class="testimonial-card scroll-fade">
+                <div class="testimonial-text">
+                    "Site4People believes in the potential of Katihar. The platform celebrates our local talent and connects us with meaningful opportunities. Truly grateful!"
+                </div>
+                <div class="testimonial-author">Deepak Verma</div>
+                <div class="testimonial-role">Freelance Consultant</div>
+                <div class="star-rating">★★★★★</div>
+            </div>
+
+            <div class="testimonial-card scroll-fade">
+                <div class="testimonial-text">
+                    "The logistics sector is booming and Site4People is matching me with perfect candidates. Their platform understands our industry needs perfectly."
+                </div>
+                <div class="testimonial-author">Harsh Dixit</div>
+                <div class="testimonial-role">Recruitment Officer, Katihar Logistics</div>
+                <div class="star-rating">★★★★★</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+      <!-- â”€â”€â”€ CONTACT US SECTION â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <section id="contact-section" style="padding: 60px 5%; max-width: 1200px; margin: 0 auto;">
+    <div style="max-width:600px; margin:0 auto; background:#ffffff; padding:40px; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.08); border-top:4px solid #1e3a8a;">
+      <h2 style="text-align:center; font-family:'Playfair Display', serif; font-size:2rem; margin-bottom:10px; color:#1e3a8a;">Contact Us</h2>
+      <p style="text-align:center; color:#475569; margin-bottom:30px;">Get in touch with our team directly. Submit your details below.</p>
+      <form onsubmit="handleMainContactSubmit(event)" style="display:flex; flex-direction:column; gap:15px;">
+        <input type="text" placeholder="Full Name" required style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <input type="email" placeholder="Email Address" required style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <input type="tel" placeholder="Mobile No." required pattern="[0-9]{10}" style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <textarea placeholder="Professional Summary" required minlength="10" rows="4" style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; resize:vertical; outline:none; font-family:'Plus Jakarta Sans', sans-serif;"></textarea>
+        <button type="submit" style="padding:14px; border-radius:8px; border:none; background:#1e3a8a; color:#fff; font-weight:bold; cursor:pointer; font-size:1rem; transition:background 0.3s; margin-top:10px;">Submit Profile</button>
+        <div class="success-msg" style="display:none; color:#166534; font-size:1rem; text-align:center; margin-top:10px; font-weight:600; background:#f0fdf4; padding:10px; border-radius:6px; border:1px solid #22c55e;">Thank you! Your profile has been sent.</div>
+      </form>
+    </div>
+        <script>
+      async function handleMainContactSubmit(e) {
+        e.preventDefault();
+        const form = e.target;
+        const btn = form.querySelector('button[type="submit"]');
+        const successMsg = form.querySelector('.success-msg');
+        const inputs = form.querySelectorAll('input, textarea');
+        const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxMSXV8pvvP8LaJPbAyRiz4nrdRJhz0OcWquTPQzRirE9Sqlyz7baepB2AF5I0Lh7PleQ/exec";
+        const data = {
+          name: inputs[0] ? inputs[0].value.trim() : "",
+          email: inputs[1] ? inputs[1].value.trim() : "",
+          phone: inputs[2] ? inputs[2].value.trim() : "",
+          summary: inputs[3] ? inputs[3].value.trim() : "",
+          pageTitle: document.title,
+          pageUrl: window.location.href,
+          timestamp: new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata", hour12: true })
+        };
+
+        const originalText = btn.textContent;
+        btn.textContent = 'Sending...';
+        btn.disabled = true;
+
+        try {
+          if (SCRIPT_URL === "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL") {
+             throw new Error("MOCK_SUCCESS");
+          }
+          const res = await fetch(SCRIPT_URL, {
+            method: "POST", mode: "cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(data)
+          });
+          if (!res.ok) throw new Error("HTTP Error");
+          successMsg.style.display = 'block';
+          form.reset();
+          setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
+        } catch (err) {
+          if (err.message === "MOCK_SUCCESS") {
+            console.warn("Script URL not set yet. Mocking success.");
+            successMsg.style.display = 'block';
+            form.reset();
+            setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
+          } else {
+            alert("Submission failed. Please check your connection.");
+          }
+        } finally {
+          btn.textContent = originalText;
+          btn.disabled = false;
+        }
+      }
+    </script>
+  </section>
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Site4People</h4>
+                <p>Empowering careers and connecting talent with opportunity in Katihar, Bihar. Together, we build a brighter professional future.</p>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">f</a>
+                    <a href="#" class="social-icon">𝕏</a>
+                    <a href="#" class="social-icon">in</a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#work">Work History</a></li>
+                    <li><a href="#market">Job Market</a></li>
+                    <li><a href="#companies">Companies</a></li>
+                    <li><a href="#contact-section">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Career Guides</a></li>
+                    <li><a href="#">Resume Tips</a></li>
+                    <li><a href="#">Interview Prep</a></li>
+                    <li><a href="#">Skill Courses</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Get job alerts and career tips delivered to your inbox</p>
+                <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+                    <button type="submit" class="newsletter-btn">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 Site4People - Katihar, Bihar. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+        </div>
+    </footer>
+
+    <!-- JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Site4People",
+        "url": "https://site4people.com/katihar",
+        "logo": "https://site4people.com/logo.png",
+        "description": "Jobs & Vacancies portal in Katihar, Bihar",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Katihar",
+            "addressRegion": "Bihar",
+            "addressCountry": "IN"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "25.5410",
+            "longitude": "87.9316"
+        }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "JobPosting",
+        "title": "Job Opportunities in Katihar",
+        "description": "Explore 3000+ job opportunities across various sectors in Katihar, Bihar",
+        "jobLocation": {
+            "@type": "Place",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Katihar",
+                "addressRegion": "Bihar",
+                "addressCountry": "IN"
+            }
+        },
+        "applicantLocationRequirements": {
+            "@type": "Country",
+            "name": "IN"
+        }
+    }
+    </script>
+
+    <script>
+        // ============= SCROLL ANIMATIONS =============
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-fade').forEach(el => {
+            observer.observe(el);
+        });
+
+        // ============= HEADER SCROLL EFFECT =============
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // ============= MOBILE MENU =============
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+            });
+        });
+
+        // ============= FORM VALIDATION & SUBMISSION =============
+        const form = document.getElementById('applicationForm');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+
+            const fullName = document.getElementById('fullName').value.trim();
+            const mobile = document.getElementById('mobile').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const about = document.getElementById('about').value.trim();
+            const interest = document.getElementById('interest').value;
+
+            // Validation
+            if (!fullName) {
+                alert('Please enter your full name');
+                return;
+            }
+
+            if (mobile.length !== 10 || !/^\d{10}$/.test(mobile)) {
+                alert('Please enter a valid 10-digit mobile number');
+                return;
+            }
+
+            if (!email.match(/^[^\s@]+@[^\s@]+\.[^\s@]+$/)) {
+                alert('Please enter a valid email address');
+                return;
+            }
+
+            if (!about) {
+                alert('Please tell us about yourself');
+                return;
+            }
+
+            if (!interest) {
+                alert('Please select your career interest');
+                return;
+            }
+
+            // Google Analytics event
+            if (typeof gtag !== 'undefined') {
+                gtag('event', 'form_submit', {
+                    'form_name': 'application_form',
+                    'career_interest': interest
+                });
+            }
+
+            // Show success popup
+            showSuccessPopup();
+
+            // Reset form
+            form.reset();
+        });
+
+        function showSuccessPopup() {
+            const popup = document.createElement('div');
+            popup.className = 'success-popup';
+            popup.textContent = "We'll be in touch soon! 🎉";
+            document.body.appendChild(popup);
+
+            setTimeout(() => {
+                popup.style.animation = 'slideInUp 0.5s ease reverse';
+                setTimeout(() => popup.remove(), 500);
+            }, 3000);
+        }
+
+        // ============= NEWSLETTER SUBSCRIPTION =============
+        function handleNewsletter(e) {
+            e.preventDefault();
+            const email = e.target.querySelector('.newsletter-input').value;
+
+            if (email) {
+                const popup = document.createElement('div');
+                popup.className = 'success-popup';
+                popup.textContent = 'Thanks for subscribing! 📧';
+                document.body.appendChild(popup);
+
+                setTimeout(() => {
+                    popup.style.animation = 'slideInUp 0.5s ease reverse';
+                    setTimeout(() => popup.remove(), 500);
+                }, 3000);
+
+                e.target.reset();
+            }
+        }
+
+        // ============= SMOOTH SCROLLING =============
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // ============= ANIMATED NUMBER COUNTERS =============
+        function animateCounter(element, target, duration = 2000) {
+            let current = 0;
+            const increment = target / (duration / 16);
+
+            const timer = setInterval(() => {
+                current += increment;
+                if (current >= target) {
+                    element.textContent = target.toLocaleString();
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        }
+
+        // Animate stats on page load
+        window.addEventListener('load', () => {
+            const statNumbers = document.querySelectorAll('.stat-number');
+            statNumbers.forEach((el, index) => {
+                const text = el.textContent;
+                const number = parseInt(text.replace(/\D/g, ''));
+                setTimeout(() => {
+                    animateCounter(el, number);
+                }, index * 200);
+            });
+        });
+
+        // ============= FORM FOCUS EFFECTS =============
+        const formInputs = document.querySelectorAll('.form-group input, .form-group textarea, .form-group select');
+
+        formInputs.forEach(input => {
+            input.addEventListener('focus', function() {
+                this.parentElement.style.transform = 'scale(1.02)';
+            });
+
+            input.addEventListener('blur', function() {
+                this.parentElement.style.transform = 'scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,1319 @@
+﻿<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gaya Jobs & Vacancies 2026 | Site4People</title>
+
+<meta name="description" content="Find latest jobs in Gaya, Bihar. Explore career opportunities in tourism, healthcare, education, railway, hospitality, IT and government sectors.">
+<meta name="keywords" content="Gaya jobs, Bihar jobs, Gaya vacancies, Bodh Gaya careers, Bihar employment, Site4People">
+<meta name="author" content="Site4People">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+:root{
+--bg:#07131f;
+--bg2:#0e1f33;
+--card:#132841;
+--gold:#ffcc70;
+--blue:#56ccf2;
+--light:#f7f7f7;
+--text:#d8e8f7;
+--glass:rgba(255,255,255,0.06);
+--border:rgba(255,255,255,0.12);
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Outfit',sans-serif;
+background:var(--bg);
+color:white;
+overflow-x:hidden;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-track{
+background:#08111b;
+}
+
+::-webkit-scrollbar-thumb{
+background:linear-gradient(var(--gold),var(--blue));
+border-radius:20px;
+}
+
+/* BACKGROUND EFFECT */
+
+body::before{
+content:'';
+position:fixed;
+inset:0;
+background:
+radial-gradient(circle at top right,rgba(86,204,242,0.15),transparent 30%),
+radial-gradient(circle at bottom left,rgba(255,204,112,0.12),transparent 30%);
+pointer-events:none;
+z-index:-1;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+top:0;
+left:0;
+right:0;
+z-index:999;
+padding:0 50px;
+backdrop-filter:blur(16px);
+background:rgba(7,19,31,0.65);
+border-bottom:1px solid rgba(255,255,255,0.08);
+}
+
+.header-inner{
+max-width:1400px;
+height:80px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:34px;
+font-family:'Playfair Display',serif;
+color:white;
+text-decoration:none;
+font-weight:700;
+}
+
+.logo span{
+color:var(--gold);
+}
+
+nav{
+display:flex;
+gap:40px;
+}
+
+nav a{
+color:#dce7f5;
+text-decoration:none;
+font-size:14px;
+letter-spacing:2px;
+text-transform:uppercase;
+transition:0.4s;
+}
+
+nav a:hover{
+color:var(--gold);
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+position:relative;
+overflow:hidden;
+padding:140px 20px 100px;
+}
+
+.hero-video{
+position:absolute;
+inset:0;
+background:url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=2070&auto=format&fit=crop') center/cover;
+filter:brightness(0.28);
+transform:scale(1.08);
+animation:zoomBg 16s infinite alternate ease-in-out;
+}
+
+@keyframes zoomBg{
+0%{transform:scale(1.08);}
+100%{transform:scale(1);}
+}
+
+.hero-overlay{
+position:absolute;
+inset:0;
+background:
+linear-gradient(to bottom,rgba(0,0,0,0.3),rgba(0,0,0,0.85));
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:1000px;
+text-align:center;
+animation:fadeUp 1.3s ease;
+}
+
+@keyframes fadeUp{
+0%{
+opacity:0;
+transform:translateY(50px);
+}
+100%{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.hero-tag{
+display:inline-block;
+padding:10px 25px;
+border:1px solid rgba(255,255,255,0.2);
+background:rgba(255,255,255,0.06);
+backdrop-filter:blur(10px);
+border-radius:40px;
+font-size:13px;
+letter-spacing:2px;
+margin-bottom:30px;
+color:var(--gold);
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{
+box-shadow:0 0 10px rgba(255,204,112,0.2);
+}
+to{
+box-shadow:0 0 35px rgba(255,204,112,0.5);
+}
+}
+
+.hero h1{
+font-size:88px;
+line-height:1.1;
+font-family:'Playfair Display',serif;
+font-weight:700;
+margin-bottom:25px;
+}
+
+.hero h1 span{
+background:linear-gradient(45deg,var(--gold),var(--blue));
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.hero p{
+font-size:20px;
+line-height:1.8;
+max-width:760px;
+margin:auto;
+color:#d6e4f3;
+margin-bottom:45px;
+}
+
+.hero-buttons{
+display:flex;
+justify-content:center;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:16px 40px;
+border-radius:50px;
+font-size:14px;
+text-decoration:none;
+letter-spacing:2px;
+text-transform:uppercase;
+transition:0.5s;
+font-weight:600;
+}
+
+.btn-primary{
+background:linear-gradient(45deg,var(--gold),#ffb347);
+color:#08111b;
+}
+
+.btn-primary:hover{
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(255,204,112,0.35);
+}
+
+.btn-secondary{
+border:1px solid rgba(255,255,255,0.2);
+color:white;
+background:rgba(255,255,255,0.04);
+backdrop-filter:blur(10px);
+}
+
+.btn-secondary:hover{
+background:white;
+color:black;
+transform:translateY(-6px);
+}
+
+/* FLOATING ORBS */
+
+.orb{
+position:absolute;
+border-radius:50%;
+filter:blur(80px);
+opacity:0.4;
+animation:float 8s infinite ease-in-out alternate;
+}
+
+.orb1{
+width:400px;
+height:400px;
+background:#2f80ed;
+top:-100px;
+left:-100px;
+}
+
+.orb2{
+width:350px;
+height:350px;
+background:#f2c94c;
+bottom:-100px;
+right:-80px;
+animation-delay:2s;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0px);
+}
+100%{
+transform:translateY(50px);
+}
+}
+
+/* STATS */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+margin-top:80px;
+}
+
+.stat-card{
+background:rgba(255,255,255,0.06);
+border:1px solid rgba(255,255,255,0.1);
+backdrop-filter:blur(14px);
+padding:35px 20px;
+border-radius:24px;
+transition:0.5s;
+}
+
+.stat-card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+.stat-card h2{
+font-size:42px;
+color:var(--gold);
+margin-bottom:10px;
+}
+
+.stat-card p{
+font-size:14px;
+margin:0;
+letter-spacing:2px;
+text-transform:uppercase;
+}
+
+/* SECTION */
+
+section{
+padding:120px 20px;
+}
+
+.container{
+max-width:1300px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:70px;
+}
+
+.section-title span{
+color:var(--gold);
+letter-spacing:3px;
+font-size:14px;
+text-transform:uppercase;
+}
+
+.section-title h2{
+font-size:58px;
+margin-top:15px;
+font-family:'Playfair Display',serif;
+}
+
+.section-title p{
+max-width:700px;
+margin:20px auto 0;
+line-height:1.8;
+color:#d0d9e6;
+}
+
+/* HISTORY */
+
+.history-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.history-card{
+background:var(--glass);
+border:1px solid var(--border);
+padding:40px;
+border-radius:26px;
+backdrop-filter:blur(16px);
+transition:0.5s;
+position:relative;
+overflow:hidden;
+}
+
+.history-card::before{
+content:'';
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:4px;
+background:linear-gradient(90deg,var(--gold),var(--blue));
+}
+
+.history-card:hover{
+transform:translateY(-10px);
+}
+
+.history-card h3{
+font-size:32px;
+margin-bottom:15px;
+font-family:'Playfair Display',serif;
+color:var(--gold);
+}
+
+.history-card p{
+line-height:1.9;
+color:#d6e3ef;
+}
+
+/* MARKET */
+
+.market{
+background:linear-gradient(to bottom,#08111b,#10253d);
+}
+
+.market-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.market-card{
+background:rgba(255,255,255,0.05);
+padding:35px;
+border-radius:24px;
+border:1px solid rgba(255,255,255,0.1);
+transition:0.5s;
+}
+
+.market-card:hover{
+transform:translateY(-12px) scale(1.02);
+}
+
+.market-card h3{
+font-size:28px;
+margin:20px 0;
+font-family:'Playfair Display',serif;
+}
+
+.market-card p{
+line-height:1.8;
+color:#d4e0eb;
+}
+
+.market-icon{
+font-size:50px;
+}
+
+/* COMPANIES */
+
+.company-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.company-card{
+background:rgba(255,255,255,0.04);
+padding:35px;
+border-radius:24px;
+border:1px solid rgba(255,255,255,0.08);
+transition:0.5s;
+position:relative;
+overflow:hidden;
+}
+
+.company-card::after{
+content:'';
+position:absolute;
+width:120%;
+height:120%;
+background:radial-gradient(circle,rgba(255,255,255,0.08),transparent 70%);
+top:-50%;
+left:-50%;
+opacity:0;
+transition:0.5s;
+}
+
+.company-card:hover::after{
+opacity:1;
+}
+
+.company-card:hover{
+transform:translateY(-12px);
+}
+
+.company-card h3{
+font-size:30px;
+margin-bottom:15px;
+font-family:'Playfair Display',serif;
+color:var(--gold);
+}
+
+.company-card p{
+line-height:1.8;
+color:#d6e2ef;
+}
+
+/* APPLY */
+
+.apply{
+position:relative;
+overflow:hidden;
+}
+
+.form-box{
+max-width:760px;
+margin:auto;
+background:rgba(255,255,255,0.06);
+padding:60px;
+border-radius:32px;
+backdrop-filter:blur(20px);
+border:1px solid rgba(255,255,255,0.1);
+position:relative;
+z-index:2;
+}
+
+.form-box h2{
+font-size:52px;
+margin-bottom:20px;
+font-family:'Playfair Display',serif;
+text-align:center;
+}
+
+.form-box p{
+text-align:center;
+margin-bottom:40px;
+line-height:1.8;
+color:#d8e6f3;
+}
+
+.form-group{
+margin-bottom:25px;
+}
+
+.form-group input,
+.form-group textarea{
+width:100%;
+padding:18px 22px;
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.1);
+border-radius:16px;
+color:white;
+font-size:15px;
+outline:none;
+transition:0.4s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus{
+border-color:var(--gold);
+box-shadow:0 0 20px rgba(255,204,112,0.25);
+}
+
+.form-group textarea{
+min-height:160px;
+resize:none;
+}
+
+.submit-btn{
+width:100%;
+padding:18px;
+border:none;
+border-radius:18px;
+background:linear-gradient(45deg,var(--gold),#ffb347);
+font-size:16px;
+font-weight:700;
+letter-spacing:2px;
+cursor:pointer;
+transition:0.5s;
+}
+
+.submit-btn:hover{
+transform:translateY(-6px);
+box-shadow:0 20px 40px rgba(255,204,112,0.35);
+}
+
+/* FOOTER */
+
+footer{
+padding:60px 20px;
+background:#060c14;
+border-top:1px solid rgba(255,255,255,0.08);
+text-align:center;
+}
+
+footer h2{
+font-size:42px;
+font-family:'Playfair Display',serif;
+margin-bottom:15px;
+}
+
+footer p{
+color:#c8d4df;
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.footer-links{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-bottom:30px;
+}
+
+.footer-links a{
+color:white;
+text-decoration:none;
+transition:0.4s;
+}
+
+.footer-links a:hover{
+color:var(--gold);
+}
+
+.copy{
+color:#8fa4b7;
+font-size:14px;
+}
+
+/* ANIMATION */
+
+.fade-up{
+opacity:0;
+transform:translateY(60px);
+transition:1s;
+}
+
+.fade-up.active{
+opacity:1;
+transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+.hero h1{
+font-size:60px;
+}
+
+.stats{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:768px){
+
+header{
+padding:0 20px;
+}
+
+nav{
+display:none;
+}
+
+.hero h1{
+font-size:46px;
+}
+
+.hero p{
+font-size:17px;
+}
+
+.section-title h2{
+font-size:42px;
+}
+
+.form-box{
+padding:35px 25px;
+}
+
+.stats{
+grid-template-columns:1fr;
+}
+
+}
+
+
+        /* --- Global Mobile-First Responsive Overrides --- */
+        
+        /* 1. Global Box Sizing & Viewport Overflow Safety */
+        *, *::before, *::after {
+            box-sizing: border-box !important;
+        }
+        
+        html, body {
+            max-width: 100vw !important;
+            overflow-x: hidden !important;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* 2. Media & Images */
+        img, video, iframe, embed, object {
+            max-width: 100% !important;
+            height: auto !important;
+            display: block;
+        }
+
+        /* 3. Typography & Headings */
+        h1, .hero-sec h1, .hero-section h1, #hero h1, .hero h1 {
+            font-size: clamp(2rem, 6vw, 4rem) !important;
+            line-height: 1.15 !important;
+        }
+        
+        h2, .section-title {
+            font-size: clamp(1.75rem, 5vw, 2.8rem) !important;
+            line-height: 1.25 !important;
+        }
+        
+        h3 {
+            font-size: clamp(1.25rem, 4vw, 1.75rem) !important;
+        }
+
+        p, .section-desc, .editorial-content p {
+            font-size: clamp(1rem, 2vw, 1.15rem) !important;
+        }
+
+        .site-logo, .brand, .logo {
+            font-size: clamp(1.5rem, 4vw, 2.2rem) !important;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 768px) {
+            /* 4. Layout Fixes: Convert Fixed-width & Grids */
+            .history-grid, 
+            .market-grid, 
+            .grid-matrix, 
+            .companies-grid, 
+            .companies-cards-grid, 
+            .card-grid,
+            .history-cards-grid,
+            .evolution-row,
+            .features-grid {
+                display: grid !important;
+                grid-template-columns: 1fr !important;
+                gap: 1.5rem !important;
+            }
+            
+            /* Section and Container Spacing */
+            section {
+                padding: 3rem 1.5rem !important;
+            }
+            
+            .container, .section-container, .wrapper {
+                padding-left: 15px !important;
+                padding-right: 15px !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            
+            /* Form Wrappers */
+            .form-wrapper, 
+            .form-container-inner, 
+            .form-card-wrapper,
+            .form-container {
+                padding: 2rem 1.2rem !important;
+                margin: 0 10px !important;
+            }
+
+            /* Timeline specific overrides */
+            .timeline::after {
+                left: 20px !important;
+            }
+            .timeline-container {
+                width: 100% !important;
+                padding-left: 3rem !important;
+                padding-right: 0 !important;
+            }
+            .timeline-container.right {
+                left: 0 !important;
+            }
+            .timeline-container::after {
+                left: 12px !important;
+            }
+            
+            /* Image banners */
+            .section-banner-img {
+                height: 250px !important;
+                margin-bottom: 2rem !important;
+            }
+
+            /* 5. Forms full width */
+            form, .field-row {
+                width: 100% !important;
+            }
+            
+            input, select, textarea, .form-control, .input-element {
+                width: 100% !important;
+                max-width: 100% !important;
+                font-size: 16px !important; /* Prevents iOS zoom */
+                padding: 14px !important;
+            }
+            
+            .tel-wrapper, .input-box-wrapper {
+                width: 100% !important;
+                display: flex !important;
+                flex-direction: row !important;
+            }
+
+            /* 6. Buttons & CTAs Touch-Friendly */
+            .cta-btn, .hero-cta, .submit-btn, .action-submit-btn, button:not(#btt):not(.hamburger):not(.burger-btn):not(#searchBtn) {
+                min-height: 48px !important; /* Minimum touch target size */
+                padding: 14px 24px !important;
+                font-size: 1.05rem !important;
+                width: 100% !important;
+                display: block !important;
+                text-align: center !important;
+                margin-top: 10px !important;
+            }
+            
+            .cta-btn {
+                width: auto !important;
+                display: inline-block !important;
+            }
+            
+            /* 7. Navigation Fixes if existing CSS missing */
+            .hamburger, .burger-btn {
+                display: flex !important;
+                z-index: 1001 !important;
+            }
+            
+            .nav-links, .nav-menu, #navWindowMenu, #navLinks {
+                display: none;
+                flex-direction: column !important;
+                position: absolute !important;
+                top: 100% !important;
+                left: 0 !important;
+                width: 100% !important;
+                background-color: var(--primary-color, #1e3a8a) !important;
+                padding: 1.5rem !important;
+                z-index: 1000 !important;
+            }
+            
+            .nav-links.active, .nav-links.show, #navWindowMenu.show, #navLinks.active {
+                display: flex !important;
+            }
+        }
+        
+        /* Extra small devices */
+        @media (max-width: 480px) {
+            section {
+                padding: 2.5rem 1rem !important;
+            }
+            .form-wrapper, .form-container-inner {
+                padding: 1.5rem 1rem !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+<div class="header-inner">
+
+<a href="#" class="logo">Site4<span>People</span></a>
+
+<nav>
+<a href="#history">History</a>
+<a href="#market">Market</a>
+<a href="#companies">Companies</a>
+<a href="#contact-section">Apply</a>
+</nav>
+
+</div>
+</header>
+
+<section class="hero">
+
+<div class="hero-video"></div>
+<div class="hero-overlay"></div>
+
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+
+<div class="hero-content">
+
+<div class="hero-tag">
+Luxury Career Portal • Gaya Bihar
+</div>
+
+<h1>
+Jobs & Careers in <span>Gaya</span>
+</h1>
+
+<p>
+Discover premium career opportunities in Gaya, Bihar —
+from tourism and hospitality near Bodh Gaya to healthcare,
+education, railway services, government sectors and modern digital jobs.
+</p>
+
+<div class="hero-buttons">
+
+<a href="#contact-section" class="btn btn-primary">
+Contact Us
+</a>
+
+<a href="#market" class="btn btn-secondary">
+Explore Jobs
+</a>
+
+</div>
+
+<div class="stats">
+
+<div class="stat-card">
+<h2>700+</h2>
+<p>Job Openings</p>
+</div>
+
+<div class="stat-card">
+<h2>120+</h2>
+<p>Companies</p>
+</div>
+
+<div class="stat-card">
+<h2>14K+</h2>
+<p>Candidates</p>
+</div>
+
+<div class="stat-card">
+<h2>9</h2>
+<p>Top Sectors</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="history">
+
+<div class="container">
+
+<div class="section-title fade-up">
+<span>History of Gaya</span>
+<h2>Economic Legacy of Gaya</h2>
+<p>
+Gaya is one of Bihar's most historic districts,
+famous for Bodh Gaya, spirituality, tourism and education.
+Over centuries, the district evolved from pilgrimage trade routes
+to a modern economy with tourism, railway and healthcare sectors.
+</p>
+</div>
+
+<div class="history-grid">
+
+<div class="history-card fade-up">
+<h3>Ancient Era</h3>
+<p>
+Gaya emerged as a sacred destination attracting pilgrims,
+monks and traders from across Asia. Religious tourism supported
+local businesses, artisans and accommodation services.
+</p>
+</div>
+
+<div class="history-card fade-up">
+<h3>British Period</h3>
+<p>
+Railway expansion connected Gaya with Kolkata and Delhi,
+boosting trade, administration and formal employment opportunities.
+</p>
+</div>
+
+<div class="history-card fade-up">
+<h3>Modern Gaya</h3>
+<p>
+Today Gaya thrives on tourism, education, railway services,
+healthcare, retail, digital services and infrastructure projects.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="market" id="market">
+
+<div class="container">
+
+<div class="section-title fade-up">
+<span>2026 Job Market</span>
+<h2>Fast Growing Industries</h2>
+<p>
+Gaya's employment market is rapidly growing through tourism,
+hospitality, healthcare, education and government initiatives.
+</p>
+</div>
+
+<div class="market-grid">
+
+<div class="market-card fade-up">
+<div class="market-icon">🏨</div>
+<h3>Hospitality</h3>
+<p>
+Luxury hotels, resorts and guest houses in Bodh Gaya
+create huge demand for managers, chefs, guides and staff.
+</p>
+</div>
+
+<div class="market-card fade-up">
+<div class="market-icon">🚆</div>
+<h3>Railway</h3>
+<p>
+Gaya Junction is among Bihar's busiest railway stations,
+supporting technical and operational employment.
+</p>
+</div>
+
+<div class="market-card fade-up">
+<div class="market-icon">🏥</div>
+<h3>Healthcare</h3>
+<p>
+Hospitals and clinics are hiring nurses, technicians,
+doctors and administrative employees.
+</p>
+</div>
+
+<div class="market-card fade-up">
+<div class="market-icon">🎓</div>
+<h3>Education</h3>
+<p>
+Schools, colleges and coaching institutes
+offer stable teaching and management careers.
+</p>
+</div>
+
+<div class="market-card fade-up">
+<div class="market-icon">💻</div>
+<h3>Digital Services</h3>
+<p>
+IT training centres and online businesses are
+creating modern opportunities for young professionals.
+</p>
+</div>
+
+<div class="market-card fade-up">
+<div class="market-icon">🛍️</div>
+<h3>Retail</h3>
+<p>
+Shopping complexes and branded stores continue
+to expand employment in sales and logistics.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="companies">
+
+<div class="container">
+
+<div class="section-title fade-up">
+<span>Major Employers</span>
+<h2>Top Companies in Gaya</h2>
+<p>
+Leading organisations and institutions shaping Gaya's employment ecosystem.
+</p>
+</div>
+
+<div class="company-grid">
+
+<div class="company-card fade-up">
+<h3>Indian Railways</h3>
+<p>
+One of the district's largest employers through
+Gaya Junction operations and railway departments.
+</p>
+</div>
+
+<div class="company-card fade-up">
+<h3>Royal Residency Bodh Gaya</h3>
+<p>
+Premium hospitality group serving international tourists
+and creating luxury hotel employment.
+</p>
+</div>
+
+<div class="company-card fade-up">
+<h3>Magadh Medical College</h3>
+<p>
+Healthcare and medical education institution
+providing professional employment opportunities.
+</p>
+</div>
+
+<div class="company-card fade-up">
+<h3>DPS Gaya</h3>
+<p>
+Major educational institution employing
+teachers, coordinators and support staff.
+</p>
+</div>
+
+<div class="company-card fade-up">
+<h3>Reliance Retail</h3>
+<p>
+Retail and supply chain operations across Bihar
+with expanding local hiring in Gaya.
+</p>
+</div>
+
+<div class="company-card fade-up">
+<h3>Bodh Gaya Tourism Network</h3>
+<p>
+Tourism ecosystem supporting guides,
+travel agencies, hotels and transport businesses.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+  <!-- â”€â”€â”€ CONTACT US SECTION â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <section id="contact-section" style="padding: 60px 5%; max-width: 1200px; margin: 0 auto;">
+    <div style="max-width:600px; margin:0 auto; background:#ffffff; padding:40px; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.08); border-top:4px solid #1e3a8a;">
+      <h2 style="text-align:center; font-family:'Playfair Display', serif; font-size:2rem; margin-bottom:10px; color:#1e3a8a;">Contact Us</h2>
+      <p style="text-align:center; color:#475569; margin-bottom:30px;">Get in touch with our team directly. Submit your details below.</p>
+      <form onsubmit="handleMainContactSubmit(event)" style="display:flex; flex-direction:column; gap:15px;">
+        <input type="text" placeholder="Full Name" required style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <input type="email" placeholder="Email Address" required style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <input type="tel" placeholder="Mobile No." required pattern="[0-9]{10}" style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <textarea placeholder="Professional Summary" required minlength="10" rows="4" style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; resize:vertical; outline:none; font-family:'Plus Jakarta Sans', sans-serif;"></textarea>
+        <button type="submit" style="padding:14px; border-radius:8px; border:none; background:#1e3a8a; color:#fff; font-weight:bold; cursor:pointer; font-size:1rem; transition:background 0.3s; margin-top:10px;">Submit Profile</button>
+        <div class="success-msg" style="display:none; color:#166534; font-size:1rem; text-align:center; margin-top:10px; font-weight:600; background:#f0fdf4; padding:10px; border-radius:6px; border:1px solid #22c55e;">Thank you! Your profile has been sent.</div>
+      </form>
+    </div>
+        <script>
+      async function handleMainContactSubmit(e) {
+        e.preventDefault();
+        const form = e.target;
+        const btn = form.querySelector('button[type="submit"]');
+        const successMsg = form.querySelector('.success-msg');
+        const inputs = form.querySelectorAll('input, textarea');
+        const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxMSXV8pvvP8LaJPbAyRiz4nrdRJhz0OcWquTPQzRirE9Sqlyz7baepB2AF5I0Lh7PleQ/exec";
+        const data = {
+          name: inputs[0] ? inputs[0].value.trim() : "",
+          email: inputs[1] ? inputs[1].value.trim() : "",
+          phone: inputs[2] ? inputs[2].value.trim() : "",
+          summary: inputs[3] ? inputs[3].value.trim() : "",
+          pageTitle: document.title,
+          pageUrl: window.location.href,
+          timestamp: new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata", hour12: true })
+        };
+
+        const originalText = btn.textContent;
+        btn.textContent = 'Sending...';
+        btn.disabled = true;
+
+        try {
+          if (SCRIPT_URL === "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL") {
+             throw new Error("MOCK_SUCCESS");
+          }
+          const res = await fetch(SCRIPT_URL, {
+            method: "POST", mode: "cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(data)
+          });
+          if (!res.ok) throw new Error("HTTP Error");
+          successMsg.style.display = 'block';
+          form.reset();
+          setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
+        } catch (err) {
+          if (err.message === "MOCK_SUCCESS") {
+            console.warn("Script URL not set yet. Mocking success.");
+            successMsg.style.display = 'block';
+            form.reset();
+            setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
+          } else {
+            alert("Submission failed. Please check your connection.");
+          }
+        } finally {
+          btn.textContent = originalText;
+          btn.disabled = false;
+        }
+      }
+    </script>
+  </section>
+    <footer>
+
+<h2>Site4People</h2>
+
+<p>
+Connecting talented professionals with premium opportunities across Bihar.
+</p>
+
+<div class="footer-links">
+
+<a href="#">Home</a>
+<a href="#">Jobs</a>
+<a href="#">Companies</a>
+<a href="#">Contact</a>
+
+</div>
+
+<div class="copy">
+© 2026 Site4People • Gaya Bihar Career Portal
+</div>
+
+</footer>
+
+<script>
+
+/* SCROLL ANIMATION */
+
+const fadeElements=document.querySelectorAll('.fade-up');
+
+const observer=new IntersectionObserver((entries)=>{
+
+entries.forEach((entry)=>{
+
+if(entry.isIntersecting){
+
+entry.target.classList.add('active');
+
+}
+
+});
+
+},{
+threshold:0.2
+});
+
+fadeElements.forEach((el)=>{
+observer.observe(el);
+});
+
+/* HEADER EFFECT */
+
+window.addEventListener('scroll',()=>{
+
+const header=document.querySelector('header');
+
+if(window.scrollY>50){
+
+header.style.background='rgba(6,12,20,0.92)';
+
+}else{
+
+header.style.background='rgba(7,19,31,0.65)';
+
+}
+
+});
+
+/* BUTTON RIPPLE */
+
+document.querySelectorAll('.btn,.submit-btn').forEach(btn=>{
+
+btn.addEventListener('mouseenter',()=>{
+
+btn.style.transform='translateY(-6px) scale(1.02)';
+
+});
+
+btn.addEventListener('mouseleave',()=>{
+
+btn.style.transform='translateY(0px) scale(1)';
+
+});
+
+});
+
+/* FLOATING EFFECT */
+
+const cards=document.querySelectorAll('.market-card,.company-card,.history-card');
+
+cards.forEach(card=>{
+
+card.addEventListener('mousemove',(e)=>{
+
+const rect=card.getBoundingClientRect();
+
+const x=e.clientX-rect.left;
+const y=e.clientY-rect.top;
+
+card.style.transform=
+`rotateX(${-(y-rect.height/2)/20}deg)
+ rotateY(${(x-rect.width/2)/20}deg)
+ translateY(-10px)`;
+
+});
+
+card.addEventListener('mouseleave',()=>{
+
+card.style.transform='rotateX(0) rotateY(0) translateY(0)';
+
+});
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,930 @@
+﻿<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site4People - Jobs & Vacancies Across India</title>
+    <meta name="description" content="Discover job opportunities and career vacancies in districts across Bihar and Chhattisgarh on Site4People">
+    <meta name="keywords" content="jobs in India, vacancies, employment, career opportunities, Bihar jobs, Chhattisgarh jobs">
+    <meta name="author" content="Site4People">
+    <meta name="robots" content="index, follow">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-navy: #1a3a52;
+            --warm-amber: #D4A574;
+            --off-white: #F8F7F4;
+            --coral: #E8714F;
+            --copper: #B87340;
+            --light-gray: #E8E4DF;
+            --text-dark: #2C2C2C;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--off-white);
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: white;
+            box-shadow: 0 2px 10px rgba(26, 58, 82, 0.1);
+            z-index: 1000;
+            padding: 1.5rem 2rem;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-navy);
+            text-decoration: none;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--primary-navy) 0%, #2a5a7f 100%);
+            color: white;
+            padding: 5rem 2rem;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -10%;
+            width: 500px;
+            height: 500px;
+            background: radial-gradient(circle, rgba(212, 165, 116, 0.15), transparent);
+            border-radius: 50%;
+            animation: float 8s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-30px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+
+        .content {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: var(--primary-navy);
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, var(--warm-amber), var(--coral));
+            margin: 1rem auto 0;
+        }
+
+        .districts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .state-section {
+            margin-bottom: 5rem;
+        }
+
+        .state-heading {
+            font-size: 1.8rem;
+            color: var(--primary-navy);
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid var(--warm-amber);
+            font-weight: 600;
+        }
+
+        .district-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(26, 58, 82, 0.08);
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+            border-left: 5px solid var(--warm-amber);
+            display: block;
+            animation: fadeInUp 0.6s ease-out both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .district-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 30px rgba(26, 58, 82, 0.15);
+            border-left-color: var(--coral);
+        }
+
+        .district-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-navy);
+            margin-bottom: 0.5rem;
+        }
+
+        .district-state {
+            color: var(--coral);
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+            font-weight: 500;
+        }
+
+        .district-desc {
+            color: #666;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .arrow {
+            display: inline-block;
+            margin-top: 1rem;
+            color: var(--warm-amber);
+            font-weight: 600;
+            transition: transform 0.3s ease;
+        }
+
+        .district-card:hover .arrow {
+            transform: translateX(5px);
+        }
+
+        footer {
+            background: var(--primary-navy);
+            color: white;
+            padding: 3rem 2rem;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .footer-content p {
+            margin-bottom: 1rem;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(212, 165, 116, 0.3);
+            padding-top: 2rem;
+            margin-top: 2rem;
+            color: #999;
+            font-size: 0.9rem;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+            text-align: center;
+        }
+
+        .stat-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(26, 58, 82, 0.08);
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--warm-amber);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .districts-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    
+        /* --- Global Mobile-First Responsive Overrides --- */
+        
+        /* 1. Global Box Sizing & Viewport Overflow Safety */
+        *, *::before, *::after {
+            box-sizing: border-box !important;
+        }
+        
+        html, body {
+            max-width: 100vw !important;
+            overflow-x: hidden !important;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* 2. Media & Images */
+        img, video, iframe, embed, object {
+            max-width: 100% !important;
+            height: auto !important;
+            display: block;
+        }
+
+        /* 3. Typography & Headings */
+        h1, .hero-sec h1, .hero-section h1, #hero h1, .hero h1 {
+            font-size: clamp(2rem, 6vw, 4rem) !important;
+            line-height: 1.15 !important;
+        }
+        
+        h2, .section-title {
+            font-size: clamp(1.75rem, 5vw, 2.8rem) !important;
+            line-height: 1.25 !important;
+        }
+        
+        h3 {
+            font-size: clamp(1.25rem, 4vw, 1.75rem) !important;
+        }
+
+        p, .section-desc, .editorial-content p {
+            font-size: clamp(1rem, 2vw, 1.15rem) !important;
+        }
+
+        .site-logo, .brand, .logo {
+            font-size: clamp(1.5rem, 4vw, 2.2rem) !important;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 768px) {
+            /* 4. Layout Fixes: Convert Fixed-width & Grids */
+            .history-grid, 
+            .market-grid, 
+            .grid-matrix, 
+            .companies-grid, 
+            .companies-cards-grid, 
+            .card-grid,
+            .history-cards-grid,
+            .evolution-row,
+            .features-grid {
+                display: grid !important;
+                grid-template-columns: 1fr !important;
+                gap: 1.5rem !important;
+            }
+            
+            /* Section and Container Spacing */
+            section {
+                padding: 3rem 1.5rem !important;
+            }
+            
+            .container, .section-container, .wrapper {
+                padding-left: 15px !important;
+                padding-right: 15px !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            
+            /* Form Wrappers */
+            .form-wrapper, 
+            .form-container-inner, 
+            .form-card-wrapper,
+            .form-container {
+                padding: 2rem 1.2rem !important;
+                margin: 0 10px !important;
+            }
+
+            /* Timeline specific overrides */
+            .timeline::after {
+                left: 20px !important;
+            }
+            .timeline-container {
+                width: 100% !important;
+                padding-left: 3rem !important;
+                padding-right: 0 !important;
+            }
+            .timeline-container.right {
+                left: 0 !important;
+            }
+            .timeline-container::after {
+                left: 12px !important;
+            }
+            
+            /* Image banners */
+            .section-banner-img {
+                height: 250px !important;
+                margin-bottom: 2rem !important;
+            }
+
+            /* 5. Forms full width */
+            form, .field-row {
+                width: 100% !important;
+            }
+            
+            input, select, textarea, .form-control, .input-element {
+                width: 100% !important;
+                max-width: 100% !important;
+                font-size: 16px !important; /* Prevents iOS zoom */
+                padding: 14px !important;
+            }
+            
+            .tel-wrapper, .input-box-wrapper {
+                width: 100% !important;
+                display: flex !important;
+                flex-direction: row !important;
+            }
+
+            /* 6. Buttons & CTAs Touch-Friendly */
+            .cta-btn, .hero-cta, .submit-btn, .action-submit-btn, button:not(#btt):not(.hamburger):not(.burger-btn):not(#searchBtn) {
+                min-height: 48px !important; /* Minimum touch target size */
+                padding: 14px 24px !important;
+                font-size: 1.05rem !important;
+                width: 100% !important;
+                display: block !important;
+                text-align: center !important;
+                margin-top: 10px !important;
+            }
+            
+            .cta-btn {
+                width: auto !important;
+                display: inline-block !important;
+            }
+            
+            /* 7. Navigation Fixes if existing CSS missing */
+            .hamburger, .burger-btn {
+                display: flex !important;
+                z-index: 1001 !important;
+            }
+            
+            .nav-links, .nav-menu, #navWindowMenu, #navLinks {
+                display: none;
+                flex-direction: column !important;
+                position: absolute !important;
+                top: 100% !important;
+                left: 0 !important;
+                width: 100% !important;
+                background-color: var(--primary-color, #1e3a8a) !important;
+                padding: 1.5rem !important;
+                z-index: 1000 !important;
+            }
+            
+            .nav-links.active, .nav-links.show, #navWindowMenu.show, #navLinks.active {
+                display: flex !important;
+            }
+        }
+        
+        /* Extra small devices */
+        @media (max-width: 480px) {
+            section {
+                padding: 2.5rem 1rem !important;
+            }
+            .form-wrapper, .form-container-inner {
+                padding: 1.5rem 1rem !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#" class="logo">Site4People</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Jobs & Vacancies Across India</h1>
+            <p>Discover career opportunities in your district</p>
+        </div>
+    </section>
+
+    <div class="content">
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-number">57</div>
+                <div class="stat-label">Districts</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">2</div>
+                <div class="stat-label">States</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">10K+</div>
+                <div class="stat-label">Job Seekers</div>
+            </div>
+        </div>
+
+        <!-- Bihar Section -->
+        <div class="state-section">
+            <h2 class="state-heading">Bihar - 36 Districts</h2>
+            <div class="districts-grid">
+                <a href="districts/aurangabad_bihar.html" class="district-card">
+                    <div class="district-name">Aurangabad</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Find jobs in Aurangabad's growing manufacturing and agricultural sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/banka_bihar.html" class="district-card">
+                    <div class="district-name">Banka</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Career opportunities in Banka's traditional and emerging industries.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/begusarai_bihar.html" class="district-card">
+                    <div class="district-name">Begusarai</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Discover vacancies in Begusarai's diverse job market.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/bhagalpur_bihar.html" class="district-card">
+                    <div class="district-name">Bhagalpur</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in silk production, education, and services sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/bhojpur_bihar.html" class="district-card">
+                    <div class="district-name">Bhojpur</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Employment in agriculture, manufacturing, and small industries.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/buxar_bihar.html" class="district-card">
+                    <div class="district-name">Buxar</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Career paths in Buxar's developing economic sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/darbhanga_bihar.html" class="district-card">
+                    <div class="district-name">Darbhanga</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in education, healthcare, and agricultural processing.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/east-champaran_bihar.html" class="district-card">
+                    <div class="district-name">East Champaran</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Employment opportunities in East Champaran's rural and urban sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/gaya_bihar.html" class="district-card">
+                    <div class="district-name">Gaya</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Diverse job market in Bihar's historic district.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/gopalganj_bihar.html" class="district-card">
+                    <div class="district-name">Gopalganj</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Career opportunities in Gopalganj's growing economy.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/jamui_bihar.html" class="district-card">
+                    <div class="district-name">Jamui</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in mining, agriculture, and local industries.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/jehanabad_bihar.html" class="district-card">
+                    <div class="district-name">Jehanabad</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Employment in Jehanabad's traditional and modern sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/kaimur_bihar.html" class="district-card">
+                    <div class="district-name">Kaimur</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Career paths in Kaimur's diverse industries.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/katihar_bihar.html" class="district-card">
+                    <div class="district-name">Katihar</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in agriculture, education, and trade sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/khagaria_bihar.html" class="district-card">
+                    <div class="district-name">Khagaria</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Employment opportunities in Khagaria's economy.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/kishanganj_bihar.html" class="district-card">
+                    <div class="district-name">Kishanganj</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Career opportunities in Kishanganj's diverse sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/lakhisarai_bihar.html" class="district-card">
+                    <div class="district-name">Lakhisarai</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in steel production and related industries.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/madhepura_bihar.html" class="district-card">
+                    <div class="district-name">Madhepura</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Employment in agriculture and emerging sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/madhubani_bihar.html" class="district-card">
+                    <div class="district-name">Madhubani</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in agriculture, arts, and education sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/munger_bihar.html" class="district-card">
+                    <div class="district-name">Munger</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Career opportunities in Munger's industrial areas.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/muzaffarpur_bihar.html" class="district-card">
+                    <div class="district-name">Muzaffarpur</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in agriculture, trade, and services.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/nalanda_bihar.html" class="district-card">
+                    <div class="district-name">Nalanda</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Employment in education, agriculture, and tourism.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/nawada_bihar.html" class="district-card">
+                    <div class="district-name">Nawada</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Career paths in Nawada's developing sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/patna_bihar.html" class="district-card">
+                    <div class="district-name">Patna</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Abundant job opportunities in Bihar's capital.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/purnia_bihar.html" class="district-card">
+                    <div class="district-name">Purnia</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in agriculture, manufacturing, and services.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/rohtas_bihar.html" class="district-card">
+                    <div class="district-name">Rohtas</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Employment in industrial and agricultural sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/saharsa_bihar.html" class="district-card">
+                    <div class="district-name">Saharsa</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Career opportunities in Saharsa's economy.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/samastipur_bihar.html" class="district-card">
+                    <div class="district-name">Samastipur</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in agriculture, trade, and emerging sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/saran_bihar.html" class="district-card">
+                    <div class="district-name">Saran</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Employment in agriculture and sugar production.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/sheikhpura_bihar.html" class="district-card">
+                    <div class="district-name">Sheikhpura</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in coal mining and related industries.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/sheohar_bihar.html" class="district-card">
+                    <div class="district-name">Sheohar</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Career opportunities in Sheohar's sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/sitamarhi_bihar.html" class="district-card">
+                    <div class="district-name">Sitamarhi</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in agriculture, education, and services.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/siwan_bihar.html" class="district-card">
+                    <div class="district-name">Siwan</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Employment opportunities in Siwan's economy.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/supaul_bihar.html" class="district-card">
+                    <div class="district-name">Supaul</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Career paths in Supaul's agricultural sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/vaishali_bihar.html" class="district-card">
+                    <div class="district-name">Vaishali</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Jobs in agriculture, manufacturing, and trade.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/west-champaran_bihar.html" class="district-card">
+                    <div class="district-name">West Champaran</div>
+                    <div class="district-state">Bihar</div>
+                    <div class="district-desc">Employment in agriculture and related sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Chhattisgarh Section -->
+        <div class="state-section">
+            <h2 class="state-heading">Chhattisgarh - 21 Districts</h2>
+            <div class="districts-grid">
+                <a href="districts/balod_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Balod</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Career opportunities in Balod's agricultural and mining sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/baloda-bazar_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Baloda Bazar</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Jobs in agriculture, forestry, and small industries.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/balrampur-ramanujganj_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Balrampur-Ramanujganj</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Employment in coal mining and related sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/bastar_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Bastar</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Career paths in forestry, agriculture, and tourism.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/bemetara_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Bemetara</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Jobs in agriculture, cement, and related industries.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/bijapur_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Bijapur</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Employment in forestry and traditional sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/bilaspur_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Bilaspur</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Diverse job market in Chhattisgarh's industrial hub.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/dantewada_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Dantewada</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Career opportunities in Dantewada's economy.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/dhamtari_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Dhamtari</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Jobs in agriculture, forestry, and services.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/durg_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Durg</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Abundant opportunities in Chhattisgarh's industrial district.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/gariaband_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Gariaband</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Career paths in agriculture and forestry sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/gaurela-pendra-marwahi_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Gaurela-Pendra-Marwahi</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Employment in mining and agricultural sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/janjgir-champa_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Janjgir-Champa</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Jobs in mining, agriculture, and manufacturing.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/jashpur_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Jashpur</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Career opportunities in Jashpur's economy.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/kabirdham_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Kabirdham</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Employment in agriculture, forestry, and tourism.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/kanker_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Kanker</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Jobs in forestry and traditional sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/khairagarh-chhuikhadan-gandai_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Khairagarh-Chhuikhadan-Gandai</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Career paths in local and emerging industries.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/kondagaon_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Kondagaon</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Employment opportunities in Kondagaon's sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/korba_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Korba</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Jobs in power generation and related industries.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/korea_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Korea</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Career opportunities in Korea's economy.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+                <a href="districts/mahasamund_chhattisgarh.html" class="district-card">
+                    <div class="district-name">Mahasamund</div>
+                    <div class="district-state">Chhattisgarh</div>
+                    <div class="district-desc">Employment in agriculture and related sectors.</div>
+                    <div class="arrow">Explore →</div>
+                </a>
+            </div>
+        </div>
+    </div>
+
+      <!-- â”€â”€â”€ CONTACT US SECTION â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <section id="contact-section" style="padding: 60px 5%; max-width: 1200px; margin: 0 auto;">
+    <div style="max-width:600px; margin:0 auto; background:#ffffff; padding:40px; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.08); border-top:4px solid #1e3a8a;">
+      <h2 style="text-align:center; font-family:'Playfair Display', serif; font-size:2rem; margin-bottom:10px; color:#1e3a8a;">Contact Us</h2>
+      <p style="text-align:center; color:#475569; margin-bottom:30px;">Get in touch with our team directly. Submit your details below.</p>
+      <form onsubmit="handleMainContactSubmit(event)" style="display:flex; flex-direction:column; gap:15px;">
+        <input type="text" placeholder="Full Name" required style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <input type="email" placeholder="Email Address" required style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <input type="tel" placeholder="Mobile No." required pattern="[0-9]{10}" style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <textarea placeholder="Professional Summary" required minlength="10" rows="4" style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; resize:vertical; outline:none; font-family:'Plus Jakarta Sans', sans-serif;"></textarea>
+        <button type="submit" style="padding:14px; border-radius:8px; border:none; background:#1e3a8a; color:#fff; font-weight:bold; cursor:pointer; font-size:1rem; transition:background 0.3s; margin-top:10px;">Submit Profile</button>
+        <div class="success-msg" style="display:none; color:#166534; font-size:1rem; text-align:center; margin-top:10px; font-weight:600; background:#f0fdf4; padding:10px; border-radius:6px; border:1px solid #22c55e;">Thank you! Your profile has been sent.</div>
+      </form>
+    </div>
+        <script>
+      async function handleMainContactSubmit(e) {
+        e.preventDefault();
+        const form = e.target;
+        const btn = form.querySelector('button[type="submit"]');
+        const successMsg = form.querySelector('.success-msg');
+        const inputs = form.querySelectorAll('input, textarea');
+        const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxMSXV8pvvP8LaJPbAyRiz4nrdRJhz0OcWquTPQzRirE9Sqlyz7baepB2AF5I0Lh7PleQ/exec";
+        const data = {
+          name: inputs[0] ? inputs[0].value.trim() : "",
+          email: inputs[1] ? inputs[1].value.trim() : "",
+          phone: inputs[2] ? inputs[2].value.trim() : "",
+          summary: inputs[3] ? inputs[3].value.trim() : "",
+          pageTitle: document.title,
+          pageUrl: window.location.href,
+          timestamp: new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata", hour12: true })
+        };
+
+        const originalText = btn.textContent;
+        btn.textContent = 'Sending...';
+        btn.disabled = true;
+
+        try {
+          if (SCRIPT_URL === "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL") {
+             throw new Error("MOCK_SUCCESS");
+          }
+          const res = await fetch(SCRIPT_URL, {
+            method: "POST", mode: "cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(data)
+          });
+          if (!res.ok) throw new Error("HTTP Error");
+          successMsg.style.display = 'block';
+          form.reset();
+          setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
+        } catch (err) {
+          if (err.message === "MOCK_SUCCESS") {
+            console.warn("Script URL not set yet. Mocking success.");
+            successMsg.style.display = 'block';
+            form.reset();
+            setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
+          } else {
+            alert("Submission failed. Please check your connection.");
+          }
+        } finally {
+          btn.textContent = originalText;
+          btn.disabled = false;
+        }
+      }
+    </script>
+  </section>
+    <footer>
+        <div class="footer-content">
+            <p style="font-size: 1.3rem; font-weight: 700;">Site4People</p>
+            <p>Your Gateway to Careers Across India</p>
+            <div class="copyright">
+                <p>&copy; 2025 Site4People. All rights reserved. | Empowering careers across India.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

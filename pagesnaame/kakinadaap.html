@@ -1,0 +1,713 @@
+﻿<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kakinada Jobs & Vacancies 2026 | Site4People</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700&display=swap');
+
+        :root {
+            --primary: #0a2e29;
+            --accent: #d4af37;
+            --bg-light: #fdfcf8;
+            --text-dark: #1a1a1a;
+            --white: #ffffff;
+            --gray: #666666;
+            --transition: all 0.5s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background-color: var(--bg-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary);
+        }
+
+        /* Smooth Scroll */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: var(--transition);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Header */
+        header {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: rgba(253, 252, 248, 0.9);
+            backdrop-filter: blur(15px);
+            padding: 1rem 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: var(--white);
+            background: linear-gradient(rgba(10, 46, 41, 0.75), rgba(10, 46, 41, 0.75)),
+                url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=1600');
+            background-size: cover;
+            background-position: center;
+            padding: 0 8%;
+        }
+
+        .hero h1 {
+            color: var(--white);
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            animation: fadeInUp 1s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 3px;
+            background: var(--accent);
+        }
+
+        /* Grid Layouts */
+        .grid-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 0;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            overflow: hidden;
+        }
+
+        .card-img-top {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .card:hover .card-img-top {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 1.5rem;
+        }
+
+        /* Vacancy Styling */
+        .v-card {
+            background: var(--white);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            border: 1px solid #eee;
+        }
+
+        .v-img-container {
+            height: 220px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .v-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: 0.8s;
+        }
+
+        .v-card:hover .v-img {
+            transform: scale(1.1);
+        }
+
+        .v-tag {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--accent);
+            color: var(--primary);
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        .v-content {
+            padding: 1.5rem;
+        }
+
+        .v-content h3 {
+            margin-bottom: 10px;
+            font-size: 1.4rem;
+        }
+
+        .v-details {
+            color: var(--gray);
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        /* Buttons */
+        .submit-btn {
+            background: var(--accent);
+            color: var(--primary);
+            padding: 15px 40px;
+            border-radius: 50px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            display: inline-block;
+        }
+
+        .submit-btn:hover {
+            background: var(--white);
+            color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .v-apply-btn {
+            width: 100%;
+            background: var(--primary);
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-weight: 500;
+        }
+
+        .v-apply-btn:hover {
+            background: var(--accent);
+            color: var(--primary);
+        }
+
+        /* Form Styling */
+        .form-section {
+            background: var(--primary);
+            color: var(--white);
+            border-radius: 30px;
+            padding: 60px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.05);
+            color: white;
+        }
+
+        input:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        footer {
+            background: #051a17;
+            color: white;
+            padding: 50px 8%;
+            text-align: center;
+        }
+    
+        /* --- Global Mobile-First Responsive Overrides --- */
+        
+        /* 1. Global Box Sizing & Viewport Overflow Safety */
+        *, *::before, *::after {
+            box-sizing: border-box !important;
+        }
+        
+        html, body {
+            max-width: 100vw !important;
+            overflow-x: hidden !important;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* 2. Media & Images */
+        img, video, iframe, embed, object {
+            max-width: 100% !important;
+            height: auto !important;
+            display: block;
+        }
+
+        /* 3. Typography & Headings */
+        h1, .hero-sec h1, .hero-section h1, #hero h1, .hero h1 {
+            font-size: clamp(2rem, 6vw, 4rem) !important;
+            line-height: 1.15 !important;
+        }
+        
+        h2, .section-title {
+            font-size: clamp(1.75rem, 5vw, 2.8rem) !important;
+            line-height: 1.25 !important;
+        }
+        
+        h3 {
+            font-size: clamp(1.25rem, 4vw, 1.75rem) !important;
+        }
+
+        p, .section-desc, .editorial-content p {
+            font-size: clamp(1rem, 2vw, 1.15rem) !important;
+        }
+
+        .site-logo, .brand, .logo {
+            font-size: clamp(1.5rem, 4vw, 2.2rem) !important;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 768px) {
+            /* 4. Layout Fixes: Convert Fixed-width & Grids */
+            .history-grid, 
+            .market-grid, 
+            .grid-matrix, 
+            .companies-grid, 
+            .companies-cards-grid, 
+            .card-grid,
+            .history-cards-grid,
+            .evolution-row,
+            .features-grid {
+                display: grid !important;
+                grid-template-columns: 1fr !important;
+                gap: 1.5rem !important;
+            }
+            
+            /* Section and Container Spacing */
+            section {
+                padding: 3rem 1.5rem !important;
+            }
+            
+            .container, .section-container, .wrapper {
+                padding-left: 15px !important;
+                padding-right: 15px !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            
+            /* Form Wrappers */
+            .form-wrapper, 
+            .form-container-inner, 
+            .form-card-wrapper,
+            .form-container {
+                padding: 2rem 1.2rem !important;
+                margin: 0 10px !important;
+            }
+
+            /* Timeline specific overrides */
+            .timeline::after {
+                left: 20px !important;
+            }
+            .timeline-container {
+                width: 100% !important;
+                padding-left: 3rem !important;
+                padding-right: 0 !important;
+            }
+            .timeline-container.right {
+                left: 0 !important;
+            }
+            .timeline-container::after {
+                left: 12px !important;
+            }
+            
+            /* Image banners */
+            .section-banner-img {
+                height: 250px !important;
+                margin-bottom: 2rem !important;
+            }
+
+            /* 5. Forms full width */
+            form, .field-row {
+                width: 100% !important;
+            }
+            
+            input, select, textarea, .form-control, .input-element {
+                width: 100% !important;
+                max-width: 100% !important;
+                font-size: 16px !important; /* Prevents iOS zoom */
+                padding: 14px !important;
+            }
+            
+            .tel-wrapper, .input-box-wrapper {
+                width: 100% !important;
+                display: flex !important;
+                flex-direction: row !important;
+            }
+
+            /* 6. Buttons & CTAs Touch-Friendly */
+            .cta-btn, .hero-cta, .submit-btn, .action-submit-btn, button:not(#btt):not(.hamburger):not(.burger-btn):not(#searchBtn) {
+                min-height: 48px !important; /* Minimum touch target size */
+                padding: 14px 24px !important;
+                font-size: 1.05rem !important;
+                width: 100% !important;
+                display: block !important;
+                text-align: center !important;
+                margin-top: 10px !important;
+            }
+            
+            .cta-btn {
+                width: auto !important;
+                display: inline-block !important;
+            }
+            
+            /* 7. Navigation Fixes if existing CSS missing */
+            .hamburger, .burger-btn {
+                display: flex !important;
+                z-index: 1001 !important;
+            }
+            
+            .nav-links, .nav-menu, #navWindowMenu, #navLinks {
+                display: none;
+                flex-direction: column !important;
+                position: absolute !important;
+                top: 100% !important;
+                left: 0 !important;
+                width: 100% !important;
+                background-color: var(--primary-color, #1e3a8a) !important;
+                padding: 1.5rem !important;
+                z-index: 1000 !important;
+            }
+            
+            .nav-links.active, .nav-links.show, #navWindowMenu.show, #navLinks.active {
+                display: flex !important;
+            }
+        }
+        
+        /* Extra small devices */
+        @media (max-width: 480px) {
+            section {
+                padding: 2.5rem 1rem !important;
+            }
+            .form-wrapper, .form-container-inner {
+                padding: 1.5rem 1rem !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="#" class="logo">Site4People</a>
+        <ul class="nav-links">
+            <li><a href="#history">History</a></li>
+            <li><a href="#vacancies">Vacancies</a></li>
+            <li><a href="#contact-section">Apply</a></li>
+        </ul>
+    </header>
+
+    <div class="hero">
+        <h1>Careers in Kakinada 2026</h1>
+        <p>Connecting the brightest minds with Andhra's Energy, Maritime & IT Hub.</p>
+        <a href="#vacancies" class="submit-btn" style="text-decoration: none;">View Latest Jobs</a>
+    </div>
+
+    <!-- Section: Industrial History -->
+    <section id="history" class="reveal">
+        <div class="section-header">
+            <h2>Industrial Legacy</h2>
+        </div>
+        <div class="grid-cards">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1524522173746-f628baad3644?auto=format&fit=crop&q=80&w=600"
+                    class="card-img-top" alt="Port">
+                <div class="card-content">
+                    <h3>Deep Water Port</h3>
+                    <p>Strategic maritime gateway driving export-import growth for the entire state.</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1513828583688-c52646db42da?auto=format&fit=crop&q=80&w=600"
+                    class="card-img-top" alt="Industry">
+                <div class="card-content">
+                    <h3>Natural Gas Hub</h3>
+                    <p>Center of India's energy security with major KG Basin offshore operations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: JOB VACANCIES (Photos Added Here) -->
+    <section id="vacancies" class="reveal" style="background: #f4f7f6;">
+        <div class="section-header">
+            <h2>Current Vacancies</h2>
+            <p>Handpicked opportunities from top employers in Kakinada</p>
+        </div>
+        <div class="grid-cards">
+
+            <!-- Job 1: IT -->
+            <div class="v-card">
+                <div class="v-img-container">
+                    <span class="v-tag">Full Time</span>
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=600"
+                        class="v-img" alt="Software Engineer">
+                </div>
+                <div class="v-content">
+                    <h3>Full Stack Developer</h3>
+                    <div class="v-details">
+                        <span>📍 Kakinada IT Park</span>
+                        <span>💰 ₹8,00,000 - ₹12,00,000 PA</span>
+                        <span>⏳ 2-4 Years Exp.</span>
+                    </div>
+                    <button class="v-apply-btn">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- Job 2: Engineering/Oil & Gas -->
+            <div class="v-card">
+                <div class="v-img-container">
+                    <span class="v-tag">Urgent</span>
+                    <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&q=80&w=600"
+                        class="v-img" alt="Safety Engineer">
+                </div>
+                <div class="v-content">
+                    <h3>HSE Safety Officer</h3>
+                    <div class="v-details">
+                        <span>📍 KG-Basin Offshore Site</span>
+                        <span>💰 ₹10,00,000 - ₹15,00,000 PA</span>
+                        <span>⏳ 5+ Years Exp.</span>
+                    </div>
+                    <button class="v-apply-btn">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- Job 3: Logistics/Port -->
+            <div class="v-card">
+                <div class="v-img-container">
+                    <span class="v-tag">Active</span>
+                    <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&q=80&w=600"
+                        class="v-img" alt="Port Operations">
+                </div>
+                <div class="v-content">
+                    <h3>Logistics Manager</h3>
+                    <div class="v-details">
+                        <span>📍 Kakinada Deep Water Port</span>
+                        <span>💰 ₹6,50,000 - ₹9,00,000 PA</span>
+                        <span>⏳ 3-5 Years Exp.</span>
+                    </div>
+                    <button class="v-apply-btn">Apply Now</button>
+                </div>
+            </div>
+
+            <!-- Job 4: Healthcare -->
+            <div class="v-card">
+                <div class="v-img-container">
+                    <span class="v-tag">New</span>
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=600"
+                        class="v-img" alt="Healthcare Nurse">
+                </div>
+                <div class="v-content">
+                    <h3>Senior Staff Nurse</h3>
+                    <div class="v-details">
+                        <span>📍 Apollo Hospitals, Kakinada</span>
+                        <span>💰 ₹35,000 - ₹50,000 PM</span>
+                        <span>⏳ 1-3 Years Exp.</span>
+                    </div>
+                    <button class="v-apply-btn">Apply Now</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section: Apply -->
+    
+
+      <!-- â”€â”€â”€ CONTACT US SECTION â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <section id="contact-section" style="padding: 60px 5%; max-width: 1200px; margin: 0 auto;">
+    <div style="max-width:600px; margin:0 auto; background:#ffffff; padding:40px; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.08); border-top:4px solid #1e3a8a;">
+      <h2 style="text-align:center; font-family:'Playfair Display', serif; font-size:2rem; margin-bottom:10px; color:#1e3a8a;">Contact Us</h2>
+      <p style="text-align:center; color:#475569; margin-bottom:30px;">Get in touch with our team directly. Submit your details below.</p>
+      <form onsubmit="handleMainContactSubmit(event)" style="display:flex; flex-direction:column; gap:15px;">
+        <input type="text" placeholder="Full Name" required style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <input type="email" placeholder="Email Address" required style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <input type="tel" placeholder="Mobile No." required pattern="[0-9]{10}" style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <textarea placeholder="Professional Summary" required minlength="10" rows="4" style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; resize:vertical; outline:none; font-family:'Plus Jakarta Sans', sans-serif;"></textarea>
+        <button type="submit" style="padding:14px; border-radius:8px; border:none; background:#1e3a8a; color:#fff; font-weight:bold; cursor:pointer; font-size:1rem; transition:background 0.3s; margin-top:10px;">Submit Profile</button>
+        <div class="success-msg" style="display:none; color:#166534; font-size:1rem; text-align:center; margin-top:10px; font-weight:600; background:#f0fdf4; padding:10px; border-radius:6px; border:1px solid #22c55e;">Thank you! Your profile has been sent.</div>
+      </form>
+    </div>
+        <script>
+      async function handleMainContactSubmit(e) {
+        e.preventDefault();
+        const form = e.target;
+        const btn = form.querySelector('button[type="submit"]');
+        const successMsg = form.querySelector('.success-msg');
+        const inputs = form.querySelectorAll('input, textarea');
+        const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxMSXV8pvvP8LaJPbAyRiz4nrdRJhz0OcWquTPQzRirE9Sqlyz7baepB2AF5I0Lh7PleQ/exec";
+        const data = {
+          name: inputs[0] ? inputs[0].value.trim() : "",
+          email: inputs[1] ? inputs[1].value.trim() : "",
+          phone: inputs[2] ? inputs[2].value.trim() : "",
+          summary: inputs[3] ? inputs[3].value.trim() : "",
+          pageTitle: document.title,
+          pageUrl: window.location.href,
+          timestamp: new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata", hour12: true })
+        };
+
+        const originalText = btn.textContent;
+        btn.textContent = 'Sending...';
+        btn.disabled = true;
+
+        try {
+          if (SCRIPT_URL === "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL") {
+             throw new Error("MOCK_SUCCESS");
+          }
+          const res = await fetch(SCRIPT_URL, {
+            method: "POST", mode: "cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(data)
+          });
+          if (!res.ok) throw new Error("HTTP Error");
+          successMsg.style.display = 'block';
+          form.reset();
+          setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
+        } catch (err) {
+          if (err.message === "MOCK_SUCCESS") {
+            console.warn("Script URL not set yet. Mocking success.");
+            successMsg.style.display = 'block';
+            form.reset();
+            setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
+          } else {
+            alert("Submission failed. Please check your connection.");
+          }
+        } finally {
+          btn.textContent = originalText;
+          btn.disabled = false;
+        }
+      }
+    </script>
+  </section>
+    <footer>
+        <p>&copy; 2026 Site4People Kakinada. Port City Career Portal.</p>
+    </footer>
+
+    <script>
+        // Scroll Reveal Animation Logic
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Form Submit simple alert
+        document.getElementById('jobForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Application submitted successfully!');
+        });
+    </script>
+
+</body>
+
+</html>

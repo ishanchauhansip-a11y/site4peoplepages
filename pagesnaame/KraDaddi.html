@@ -1,0 +1,384 @@
+﻿<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Kra Daadi Jobs & Vacancies 2026 | Site4People</title>
+    <meta name="description" content="Explore career opportunities in Kra Daadi, Arunachal Pradesh. Find jobs in Agriculture, Hydropower, Infrastructure, and Government sectors. Apply directly on Site4People.">
+    <meta name="keywords" content="Kra Daadi jobs, Jamin vacancies, Palin careers, Chambang jobs, Arunachal agriculture jobs, Kurung river hydropower, Site4People Kra Daadi">
+    <meta name="author" content="Site4People">
+    
+    <meta name="geo.region" content="IN-AR">
+    <meta name="geo.placename" content="Kra Daadi, Arunachal Pradesh, India">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=DM+Serif+Display&display=swap');
+
+        :root {
+            --primary: #0f766e; /* Teal representing the Kurung and Panyor rivers */
+            --accent: #f59e0b;  /* Amber for the harvest and high-altitude sun */
+            --bg-off-white: #fafaf9;
+            --text-dark: #1c1917;
+            --white: #ffffff;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+        body { font-family: 'DM Sans', sans-serif; background-color: var(--bg-off-white); color: var(--text-dark); line-height: 1.6; overflow-x: hidden; }
+        h1, h2, h3 { font-family: 'DM Serif Display', serif; font-weight: 400; }
+        .container { max-width: 1140px; margin: 0 auto; padding: 0 20px; }
+
+        header { position: fixed; top: 0; width: 100%; background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); z-index: 1000; box-shadow: 0 2px 20px rgba(0,0,0,0.05); padding: 15px 0; }
+        nav { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-family: 'DM Serif Display', serif; font-size: 1.5rem; color: var(--primary); text-decoration: none; }
+        .nav-links a { text-decoration: none; color: var(--text-dark); font-weight: 500; font-size: 0.9rem; transition: var(--transition); border: 1px solid var(--primary); padding: 8px 20px; border-radius: 5px; }
+        .nav-links a:hover { background: var(--primary); color: white; }
+
+        /* Hero Section for Kra Daadi */
+        .hero { 
+            padding: 200px 0 120px; 
+            background: linear-gradient(rgba(28, 25, 23, 0.7), rgba(15, 118, 110, 0.8)), 
+                        url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=1920'); 
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: var(--white); 
+            text-align: center; 
+        }
+        .hero h1 { font-size: clamp(2.5rem, 6vw, 4rem); margin-bottom: 10px; }
+        .hero p { font-size: 1.2rem; opacity: 0.9; margin-bottom: 30px; }
+        .badge { display: inline-block; background: var(--accent); color: #000; padding: 8px 20px; border-radius: 50px; font-weight: 700; text-transform: uppercase; font-size: 0.75rem; letter-spacing: 1px; margin-bottom: 20px; }
+
+        /* Featured Photo Styles */
+        .featured-photo-wrap { margin-top: -60px; position: relative; z-index: 10; }
+        .photo-card { width: 100%; height: 450px; border-radius: 20px; overflow: hidden; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); border: 8px solid var(--white); }
+        .photo-card img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease; }
+        .photo-card:hover img { transform: scale(1.05); }
+
+        section { padding: 100px 0; opacity: 0; transform: translateY(30px); transition: var(--transition); }
+        section.visible { opacity: 1; transform: translateY(0); }
+        
+        .section-title { text-align: center; margin-bottom: 60px; }
+        .section-title h2 { font-size: 2.5rem; color: var(--primary); }
+        .line { width: 60px; height: 3px; background: var(--accent); margin: 20px auto; }
+
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: var(--white); padding: 40px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.03); border-top: 4px solid transparent; transition: var(--transition); }
+        .card:hover { transform: translateY(-10px); border-top-color: var(--accent); }
+        .card h3 { color: var(--primary); margin-bottom: 15px; }
+
+        .form-container { max-width: 600px; margin: 0 auto; background: var(--primary); padding: 50px; border-radius: 20px; color: var(--white); }
+        input, textarea { width: 100%; padding: 12px; margin-top: 12px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.05); border-radius: 6px; color: white; }
+        .submit-btn { width: 100%; padding: 15px; background: var(--accent); color: #000; border: none; border-radius: 6px; font-weight: 700; cursor: pointer; margin-top: 20px; font-size: 1rem; }
+
+        .prompt-box { background: #f0fdfa; padding: 25px; border-radius: 8px; font-size: 0.9rem; font-family: monospace; color: #134e4a; margin-top: 40px; border-left: 5px solid var(--primary); }
+
+        footer { background: #1c1917; color: #a8a29e; padding: 60px 0; text-align: center; }
+    
+        /* --- Global Mobile-First Responsive Overrides --- */
+        
+        /* 1. Global Box Sizing & Viewport Overflow Safety */
+        *, *::before, *::after {
+            box-sizing: border-box !important;
+        }
+        
+        html, body {
+            max-width: 100vw !important;
+            overflow-x: hidden !important;
+            -webkit-text-size-adjust: 100%;
+        }
+
+        /* 2. Media & Images */
+        img, video, iframe, embed, object {
+            max-width: 100% !important;
+            height: auto !important;
+            display: block;
+        }
+
+        /* 3. Typography & Headings */
+        h1, .hero-sec h1, .hero-section h1, #hero h1, .hero h1 {
+            font-size: clamp(2rem, 6vw, 4rem) !important;
+            line-height: 1.15 !important;
+        }
+        
+        h2, .section-title {
+            font-size: clamp(1.75rem, 5vw, 2.8rem) !important;
+            line-height: 1.25 !important;
+        }
+        
+        h3 {
+            font-size: clamp(1.25rem, 4vw, 1.75rem) !important;
+        }
+
+        p, .section-desc, .editorial-content p {
+            font-size: clamp(1rem, 2vw, 1.15rem) !important;
+        }
+
+        .site-logo, .brand, .logo {
+            font-size: clamp(1.5rem, 4vw, 2.2rem) !important;
+        }
+
+        /* Responsive Breakpoints */
+        @media (max-width: 768px) {
+            /* 4. Layout Fixes: Convert Fixed-width & Grids */
+            .history-grid, 
+            .market-grid, 
+            .grid-matrix, 
+            .companies-grid, 
+            .companies-cards-grid, 
+            .card-grid,
+            .history-cards-grid,
+            .evolution-row,
+            .features-grid {
+                display: grid !important;
+                grid-template-columns: 1fr !important;
+                gap: 1.5rem !important;
+            }
+            
+            /* Section and Container Spacing */
+            section {
+                padding: 3rem 1.5rem !important;
+            }
+            
+            .container, .section-container, .wrapper {
+                padding-left: 15px !important;
+                padding-right: 15px !important;
+                width: 100% !important;
+                max-width: 100% !important;
+            }
+            
+            /* Form Wrappers */
+            .form-wrapper, 
+            .form-container-inner, 
+            .form-card-wrapper,
+            .form-container {
+                padding: 2rem 1.2rem !important;
+                margin: 0 10px !important;
+            }
+
+            /* Timeline specific overrides */
+            .timeline::after {
+                left: 20px !important;
+            }
+            .timeline-container {
+                width: 100% !important;
+                padding-left: 3rem !important;
+                padding-right: 0 !important;
+            }
+            .timeline-container.right {
+                left: 0 !important;
+            }
+            .timeline-container::after {
+                left: 12px !important;
+            }
+            
+            /* Image banners */
+            .section-banner-img {
+                height: 250px !important;
+                margin-bottom: 2rem !important;
+            }
+
+            /* 5. Forms full width */
+            form, .field-row {
+                width: 100% !important;
+            }
+            
+            input, select, textarea, .form-control, .input-element {
+                width: 100% !important;
+                max-width: 100% !important;
+                font-size: 16px !important; /* Prevents iOS zoom */
+                padding: 14px !important;
+            }
+            
+            .tel-wrapper, .input-box-wrapper {
+                width: 100% !important;
+                display: flex !important;
+                flex-direction: row !important;
+            }
+
+            /* 6. Buttons & CTAs Touch-Friendly */
+            .cta-btn, .hero-cta, .submit-btn, .action-submit-btn, button:not(#btt):not(.hamburger):not(.burger-btn):not(#searchBtn) {
+                min-height: 48px !important; /* Minimum touch target size */
+                padding: 14px 24px !important;
+                font-size: 1.05rem !important;
+                width: 100% !important;
+                display: block !important;
+                text-align: center !important;
+                margin-top: 10px !important;
+            }
+            
+            .cta-btn {
+                width: auto !important;
+                display: inline-block !important;
+            }
+            
+            /* 7. Navigation Fixes if existing CSS missing */
+            .hamburger, .burger-btn {
+                display: flex !important;
+                z-index: 1001 !important;
+            }
+            
+            .nav-links, .nav-menu, #navWindowMenu, #navLinks {
+                display: none;
+                flex-direction: column !important;
+                position: absolute !important;
+                top: 100% !important;
+                left: 0 !important;
+                width: 100% !important;
+                background-color: var(--primary-color, #1e3a8a) !important;
+                padding: 1.5rem !important;
+                z-index: 1000 !important;
+            }
+            
+            .nav-links.active, .nav-links.show, #navWindowMenu.show, #navLinks.active {
+                display: flex !important;
+            }
+        }
+        
+        /* Extra small devices */
+        @media (max-width: 480px) {
+            section {
+                padding: 2.5rem 1rem !important;
+            }
+            .form-wrapper, .form-container-inner {
+                padding: 1.5rem 1rem !important;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Site4People</a>
+                <div class="nav-links"><a href="#contact-section">Contact Us</a></div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero visible" style="opacity:1; transform:none;">
+            <div class="container">
+                <span class="badge">Kra Daadi District Career Hub</span>
+                <h1>Careers in Arunachal's High Frontier</h1>
+                <p>Opportunities in Jamin, Palin, Tali, and the Kurung Valley</p>
+            </div>
+        </section>
+
+        <!-- NEW PHOTO SECTION -->
+        <div class="container featured-photo-wrap">
+            <div class="photo-card">
+                <img src="https://images.unsplash.com/photo-1542332213-9b5a5a3fad35?auto=format&fit=crop&q=80&w=1200" alt="Majestic mountains of the Kra Daadi region">
+            </div>
+        </div>
+
+        <section id="sectors" class="container">
+            <div class="section-title">
+                <h2>Economic Drivers of Kra Daadi</h2>
+                <div class="line"></div>
+            </div>
+            <div class="grid">
+                <div class="card">
+                    <h3>Organic Agriculture</h3>
+                    <p>Known for <strong>Large Cardamom, Ginger, and Large Citrus</strong> production. Demand for Horticulture Development Officers, Organic Farming Consultants, and Logistics Managers.</p>
+                </div>
+                <div class="card">
+                    <h3>Hydropower Potential</h3>
+                    <p>The <strong>Kurung River</strong> basin offers immense energy potential. Opportunities for Civil Engineers, Environmental Scientists, and Power Plant Maintenance Staff.</p>
+                </div>
+                <div class="card">
+                    <h3>Infrastructure & Construction</h3>
+                    <p>With Jamin developing as the new district headquarters, there is a steady demand for Urban Planning experts, Surveyors, and Construction Project Managers.</p>
+                </div>
+            </div>
+        </section>
+
+        
+    </main>
+
+      <!-- â”€â”€â”€ CONTACT US SECTION â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ -->
+  <section id="contact-section" style="padding: 60px 5%; max-width: 1200px; margin: 0 auto;">
+    <div style="max-width:600px; margin:0 auto; background:#ffffff; padding:40px; border-radius:12px; box-shadow:0 10px 30px rgba(0,0,0,0.08); border-top:4px solid #1e3a8a;">
+      <h2 style="text-align:center; font-family:'Playfair Display', serif; font-size:2rem; margin-bottom:10px; color:#1e3a8a;">Contact Us</h2>
+      <p style="text-align:center; color:#475569; margin-bottom:30px;">Get in touch with our team directly. Submit your details below.</p>
+      <form onsubmit="handleMainContactSubmit(event)" style="display:flex; flex-direction:column; gap:15px;">
+        <input type="text" placeholder="Full Name" required style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <input type="email" placeholder="Email Address" required style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <input type="tel" placeholder="Mobile No." required pattern="[0-9]{10}" style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; outline:none; font-family:'Plus Jakarta Sans', sans-serif;">
+        <textarea placeholder="Professional Summary" required minlength="10" rows="4" style="width:100%; padding:14px; border-radius:8px; border:1px solid #cbd5e1; font-size:1rem; resize:vertical; outline:none; font-family:'Plus Jakarta Sans', sans-serif;"></textarea>
+        <button type="submit" style="padding:14px; border-radius:8px; border:none; background:#1e3a8a; color:#fff; font-weight:bold; cursor:pointer; font-size:1rem; transition:background 0.3s; margin-top:10px;">Submit Profile</button>
+        <div class="success-msg" style="display:none; color:#166534; font-size:1rem; text-align:center; margin-top:10px; font-weight:600; background:#f0fdf4; padding:10px; border-radius:6px; border:1px solid #22c55e;">Thank you! Your profile has been sent.</div>
+      </form>
+    </div>
+        <script>
+      async function handleMainContactSubmit(e) {
+        e.preventDefault();
+        const form = e.target;
+        const btn = form.querySelector('button[type="submit"]');
+        const successMsg = form.querySelector('.success-msg');
+        const inputs = form.querySelectorAll('input, textarea');
+        const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxMSXV8pvvP8LaJPbAyRiz4nrdRJhz0OcWquTPQzRirE9Sqlyz7baepB2AF5I0Lh7PleQ/exec";
+        const data = {
+          name: inputs[0] ? inputs[0].value.trim() : "",
+          email: inputs[1] ? inputs[1].value.trim() : "",
+          phone: inputs[2] ? inputs[2].value.trim() : "",
+          summary: inputs[3] ? inputs[3].value.trim() : "",
+          pageTitle: document.title,
+          pageUrl: window.location.href,
+          timestamp: new Date().toLocaleString("en-US", { timeZone: "Asia/Kolkata", hour12: true })
+        };
+
+        const originalText = btn.textContent;
+        btn.textContent = 'Sending...';
+        btn.disabled = true;
+
+        try {
+          if (SCRIPT_URL === "YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL") {
+             throw new Error("MOCK_SUCCESS");
+          }
+          const res = await fetch(SCRIPT_URL, {
+            method: "POST", mode: "cors",
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(data)
+          });
+          if (!res.ok) throw new Error("HTTP Error");
+          successMsg.style.display = 'block';
+          form.reset();
+          setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
+        } catch (err) {
+          if (err.message === "MOCK_SUCCESS") {
+            console.warn("Script URL not set yet. Mocking success.");
+            successMsg.style.display = 'block';
+            form.reset();
+            setTimeout(() => { successMsg.style.display = 'none'; }, 4000);
+          } else {
+            alert("Submission failed. Please check your connection.");
+          }
+        } finally {
+          btn.textContent = originalText;
+          btn.disabled = false;
+        }
+      }
+    </script>
+  </section>
+    <footer>
+        <p>&copy; 2026 Site4People. Empowering the workforce of Kra Daadi, Arunachal Pradesh.</p>
+    </footer>
+
+    <script>
+        document.getElementById('jobForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.style.display = 'none';
+            document.getElementById('success-msg').style.display = 'block';
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('section').forEach(section => observer.observe(section));
+    </script>
+</body>
+</html>

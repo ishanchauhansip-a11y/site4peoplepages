@@ -126,7 +126,7 @@ $responsiveCSS = @"
             }
 
             /* 6. Buttons & CTAs Touch-Friendly */
-            .cta-btn, .hero-cta, .submit-btn, .action-submit-btn, button {
+            .cta-btn, .hero-cta, .submit-btn, .action-submit-btn, button:not(#btt):not(.hamburger):not(.burger-btn):not(#searchBtn) {
                 min-height: 48px !important; /* Minimum touch target size */
                 padding: 14px 24px !important;
                 font-size: 1.05rem !important;
